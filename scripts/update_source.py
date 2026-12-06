@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build an AltStore/LiveContainer-compatible source for Breeze iOS."""
+"""Generate apps.json for Breeze and i短剧 from their stable GitHub iOS releases."""
 from __future__ import annotations
 
 import json
@@ -8,83 +8,64 @@ import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
-API_URL = "https://api.github.com/repos/breeze-project-org/Breeze/releases?per_page=100"
-APP_VERSION_RE = re.compile(r"^v?(\d+(?:\.\d+){1,3})$")
-IPA_RE = re.compile(r"^Breeze-iOS-v(.+)\.ipa$", re.IGNORECASE)
+HEADERS = {
+    "Accept": "application/vnd.github+json",
+    "User-Agent": "Breeze-LiveContainer-Source",
+    "X-GitHub-Api-Version": "2022-11-28",
+}
+REPOSITORIES = {
+    "breeze": "https://api.github.com/repos/breeze-project-org/Breeze/releases?per_page=100",
+    "iduanju": "https://api.github.com/repos/my-name-is-alan/iDuanJu/releases?per_page=100",
+}
 
-def fetch_releases():
-    request = urllib.request.Request(
-        API_URL,
-        headers={
-            "Accept": "application/vnd.github+json",
-            "User-Agent": "Breeze-LiveContainer-Source",
-            "X-GitHub-Api-Version": "2022-11-28",
-        },
-    )
-    with urllib.request.urlopen(request, timeout=30) as response:
+def fetch_releases(url: str):
+    request = urllib.request.Request(url, headers=HEADERS)
+    with urllib.request.urlopen(request, timeout=45) as response:
         return json.load(response)
 
-def version_key(value: str):
-    match = APP_VERSION_RE.fullmatch(value)
-    if not match:
-        return None
-    return tuple(int(part) for part in match.group(1).split("."))
+def numeric_key(version: str):
+    return tuple(int(part) for part in version.split("."))
 
-def main():
-    releases = fetch_releases()
+def release_date(release):
+    return (
+        release.get("published_at")
+        or release.get("created_at")
+        or datetime.now(timezone.utc).isoformat().replace("+00:00", "Z")
+    )
+
+def build_breeze():
     versions = []
+    tag_re = re.compile(r"^v?(\d+(?:\.\d+){1,3})$")
+    ipa_re = re.compile(r"^Breeze-iOS-v(\d+(?:\.\d+){1,3})\.ipa$", re.IGNORECASE)
 
-    for release in releases:
+    for release in fetch_releases(REPOSITORIES["breeze"]):
         if release.get("draft") or release.get("prerelease"):
             continue
-
-        tag = release.get("tag_name", "")
-        tag_match = APP_VERSION_RE.fullmatch(tag)
-        if not tag_match:
+        tag = tag_re.fullmatch(release.get("tag_name", ""))
+        if not tag:
             continue
-        version = tag_match.group(1)
-
+        version = tag.group(1)
         asset = next(
-            (
-                item for item in release.get("assets", [])
-                if IPA_RE.fullmatch(item.get("name", ""))
-                and IPA_RE.fullmatch(item.get("name", "")).group(1) == version
-            ),
+            (a for a in release.get("assets", [])
+             if (m := ipa_re.fullmatch(a.get("name", ""))) and m.group(1) == version),
             None,
         )
-        if not asset:
+        if not asset or not asset.get("browser_download_url"):
             continue
-
-        download_url = asset.get("browser_download_url")
-        if not download_url or not download_url.startswith("https://github.com/"):
-            continue
-
-        published = release.get("published_at") or release.get("created_at")
-        if not published:
-            published = datetime.now(timezone.utc).isoformat().replace("+00:00", "Z")
-
-        notes = (release.get("body") or "").strip()
-        if not notes:
-            notes = f"Breeze iOS {version}"
-
         versions.append({
             "version": version,
             "buildVersion": version,
-            "date": published,
-            "downloadURL": download_url,
+            "date": release_date(release),
+            "downloadURL": asset["browser_download_url"],
             "size": int(asset.get("size", 0)),
             "minOSVersion": "15.0",
-            "localizedDescription": notes,
+            "localizedDescription": (release.get("body") or "").strip() or f"Breeze iOS {version}",
         })
 
-    # Semantic numeric ordering, independent of the API's release ordering.
-    versions.sort(key=lambda item: version_key(item["version"]) or (), reverse=True)
+    versions.sort(key=lambda item: numeric_key(item["version"]), reverse=True)
     if not versions:
-        raise RuntimeError(
-            "No stable Breeze iOS IPA release was found; refusing to publish an empty source."
-        )
-
-    app = {
+        raise RuntimeError("No stable Breeze iOS IPA release found.")
+    return {
         "name": "Breeze",
         "bundleIdentifier": "com.zephyr.breeze",
         "developerName": "deretame",
@@ -97,18 +78,65 @@ def main():
         "versions": versions,
     }
 
+def build_iduanju():
+    versions = []
+    tag_re = re.compile(r"^v(\d+(?:\.\d+){1,3})-release$")
+    ipa_re = re.compile(r"^STV-(\d+(?:\.\d+){1,3})b(\d+)-unsigned\.ipa$", re.IGNORECASE)
+
+    for release in fetch_releases(REPOSITORIES["iduanju"]):
+        if release.get("draft") or release.get("prerelease"):
+            continue
+        tag = tag_re.fullmatch(release.get("tag_name", ""))
+        if not tag:
+            continue
+        version = tag.group(1)
+        asset = next(
+            (a for a in release.get("assets", [])
+             if (m := ipa_re.fullmatch(a.get("name", ""))) and m.group(1) == version),
+            None,
+        )
+        if not asset or not asset.get("browser_download_url"):
+            continue
+        build_match = ipa_re.fullmatch(asset["name"])
+        versions.append({
+            "version": version,
+            "buildVersion": build_match.group(2),
+            "date": release_date(release),
+            "downloadURL": asset["browser_download_url"],
+            "size": int(asset.get("size", 0)),
+            "minOSVersion": "16.0",
+            "localizedDescription": (release.get("body") or "").strip() or f"i短剧 iOS {version}",
+        })
+
+    versions.sort(key=lambda item: numeric_key(item["version"]), reverse=True)
+    if not versions:
+        raise RuntimeError("No stable i短剧 iOS IPA release found.")
+    return {
+        "name": "i短剧",
+        "bundleIdentifier": "com.local.STV",
+        "developerName": "my-name-is-alan",
+        "subtitle": "跨平台短剧播放与阅读框架",
+        "localizedDescription": (
+            "i短剧是面向 iOS / iPadOS 的跨端播放与阅读框架。App 本身不内置片源、"
+            "书源、漫画源或插件，需用户自行导入。最低要求 iOS 16.0；上游提供未签名 "
+            "IPA，需使用 TrollStore 或自签工具侧载。"
+        ),
+        "tintColor": "#3B82F6",
+        "versions": versions,
+    }
+
+def main():
     source = {
         "name": "Breeze LiveContainer Source",
         "identifier": "a329424745-dotcom.Breeze-LiveContainer-Source",
-        "apps": [app],
+        "apps": [build_breeze(), build_iduanju()],
     }
-
-    output = Path("apps.json")
-    output.write_text(
+    Path("apps.json").write_text(
         json.dumps(source, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
-    print(f"Wrote {output}: {len(versions)} stable IPA version(s); latest={versions[0]['version']}")
+    for app in source["apps"]:
+        print(f'{app["name"]}: {len(app["versions"])} stable iOS version(s); latest={app["versions"][0]["version"]}')
 
 if __name__ == "__main__":
     main()
