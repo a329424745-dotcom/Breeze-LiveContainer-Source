@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate apps.json for Breeze and i短剧 from their stable GitHub iOS releases."""
+"""Generate apps.json for Breeze, i短剧 and HGhubX stable GitHub iOS releases."""
 from __future__ import annotations
 
 import json
@@ -16,6 +16,7 @@ HEADERS = {
 REPOSITORIES = {
     "breeze": "https://api.github.com/repos/breeze-project-org/Breeze/releases?per_page=100",
     "iduanju": "https://api.github.com/repos/my-name-is-alan/iDuanJu/releases?per_page=100",
+    "hghubx": "https://api.github.com/repos/zxsos/HGhubX/releases?per_page=100",
 }
 
 def fetch_releases(url: str):
@@ -127,11 +128,60 @@ def build_iduanju():
         "versions": versions,
     }
 
+
+def build_hghubx():
+    versions = []
+    tag_re = re.compile(r"^v(\\d+(?:\\.\\d+){1,3})$")
+    ipa_re = re.compile(r"^HGhubX_(\\d+(?:\\.\\d+){1,3})_ios\\.ipa$", re.IGNORECASE)
+
+    for release in fetch_releases(REPOSITORIES["hghubx"]):
+        if release.get("draft") or release.get("prerelease"):
+            continue
+        tag = tag_re.fullmatch(release.get("tag_name", ""))
+        if not tag:
+            continue
+        version = tag.group(1)
+        asset = next(
+            (a for a in release.get("assets", [])
+             if (m := ipa_re.fullmatch(a.get("name", ""))) and m.group(1) == version),
+            None,
+        )
+        if not asset or not asset.get("browser_download_url"):
+            continue
+        versions.append({
+            "version": version,
+            "buildVersion": version,
+            "date": release_date(release),
+            "downloadURL": asset["browser_download_url"],
+            "size": int(asset.get("size", 0)),
+            "localizedDescription": (
+                f"HGhubX {version} iOS 正式版。上游 IPA 未签名，安装前需自行签名。"
+            ),
+        })
+
+    versions.sort(key=lambda item: numeric_key(item["version"]), reverse=True)
+    if not versions:
+        raise RuntimeError("No stable HGhubX iOS IPA release found.")
+    return {
+        "name": "HGhubX",
+        "bundleIdentifier": "com.hghubx.app",
+        "developerName": "zxsos",
+        "subtitle": "跨平台纯壳视频客户端",
+        "localizedDescription": (
+            "HGhubX 是跨平台纯壳客户端，不内置视频源，支持用户按需导入插件与站点订阅。"
+            "上游 iOS IPA 未签名，需自行签名后安装。仅供非商业学习与个人使用；"
+            "请遵守项目使用须知及所在地法律。"
+        ),
+        "tintColor": "#2563EB",
+        "iconURL": "https://raw.githubusercontent.com/zxsos/HGhubX/main/src-tauri/icons/icon.png",
+        "versions": versions,
+    }
+
 def main():
     source = {
         "name": "Breeze LiveContainer Source",
         "identifier": "a329424745-dotcom.Breeze-LiveContainer-Source",
-        "apps": [build_breeze(), build_iduanju()],
+        "apps": [build_breeze(), build_iduanju(), build_hghubx()],
     }
     Path("apps.json").write_text(
         json.dumps(source, ensure_ascii=False, indent=2) + "\n",
