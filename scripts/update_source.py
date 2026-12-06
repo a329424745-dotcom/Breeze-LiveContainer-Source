@@ -75,6 +75,7 @@ def build_breeze():
             "支持本地阅读与云收藏。此软件源自动跟踪上游 GitHub 稳定版 iOS IPA。"
         ),
         "tintColor": "#E03030",
+        "iconURL": "https://raw.githubusercontent.com/breeze-project-org/Breeze/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
         "versions": versions,
     }
 
@@ -122,6 +123,7 @@ def build_iduanju():
             "IPA，需使用 TrollStore 或自签工具侧载。"
         ),
         "tintColor": "#3B82F6",
+        "iconURL": "https://raw.githubusercontent.com/my-name-is-alan/iDuanJu/main/STV/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
         "versions": versions,
     }
 
