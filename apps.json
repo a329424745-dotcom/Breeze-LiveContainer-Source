@@ -9,6 +9,7 @@
       "subtitle": "使用 Flutter 开发的插件化漫画阅读器",
       "localizedDescription": "Breeze 是一款跨平台漫画阅读器，漫画源以插件形式提供，支持本地阅读与云收藏。此软件源自动跟踪上游 GitHub 稳定版 iOS IPA。",
       "tintColor": "#E03030",
+      "iconURL": "https://raw.githubusercontent.com/breeze-project-org/Breeze/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "versions": [
         {
           "version": "3.1.3",
@@ -280,17 +281,35 @@
           "minOSVersion": "15.0",
           "localizedDescription": "## 📝 更新日志\n## [v3.0.12]\n\n##### v2更新至v3前请先备份好数据以避免数据丢失，更新后可在设置中打开回退开关添加首页和排行版界面\n\n### 功能更新\n\n- 添加自定义导出目录功能（IOS不支持）\n\n### bug修复\n\n- 修复部分插件无法正常工作的问题\n- 优化旧版首页加载逻辑，减少出错概率，优化报错信息\n\n### 优化\n\n- 优化书架长按菜单显示效果，避免部分设备无法正常显示\n- 优化阅读页从右往左的双页模式拼接逻辑，优化鼠标滚轮翻页体验\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n| **Windows** | [windows-installer-v3.0.12.exe](https://github.com/deretame/Breeze/releases/download/v3.0.12/windows-installer-v3.0.12.exe) |\n| **macOS** | [Breeze-macOS-v3.0.12.dmg](https://github.com/deretame/Breeze/releases/download/v3.0.12/Breeze-macOS-v3.0.12.dmg) |\n| **Android** | [app-arm64-v8a-release-v3.0.12.apk](https://github.com/deretame/Breeze/releases/download/v3.0.12/app-arm64-v8a-release-v3.0.12.apk) |\n| **iOS** | [Breeze-iOS-v3.0.12.ipa](https://github.com/deretame/Breeze/releases/download/v3.0.12/Breeze-iOS-v3.0.12.ipa) |\n| **Linux** | [breeze-v3.0.12.flatpak](https://github.com/deretame/Breeze/releases/download/v3.0.12/breeze-v3.0.12.flatpak) |\n\n> 💡 **不知道该下载哪个文件？**\n> 请查看 [详细安装指南](https://github.com/deretame/Breeze#-%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85)。"
         }
-      ],
-      "iconURL": "https://raw.githubusercontent.com/breeze-project-org/Breeze/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png"
+      ]
     },
     {
       "name": "i短剧",
       "bundleIdentifier": "com.local.STV",
       "developerName": "my-name-is-alan",
       "subtitle": "跨平台短剧播放与阅读框架",
-      "localizedDescription": "i短剧是面向 iOS / iPadOS 的跨端播放与阅读框架。App 本身不内置片源、书源、漫画源或插件，需用户自行导入。iOS 最低要求 16.0；上游提供未签名 IPA，需使用 TrollStore 或自签工具侧载。",
+      "localizedDescription": "i短剧是面向 iOS / iPadOS 的跨端播放与阅读框架。App 本身不内置片源、书源、漫画源或插件，需用户自行导入。最低要求 iOS 16.0；上游提供未签名 IPA，需使用 TrollStore 或自签工具侧载。",
       "tintColor": "#3B82F6",
+      "iconURL": "https://raw.githubusercontent.com/my-name-is-alan/iDuanJu/main/STV/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "versions": [
+        {
+          "version": "1.0.15",
+          "buildVersion": "16",
+          "date": "2026-12-06T08:59:51Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.15-release/STV-1.0.15b16-unsigned.ipa",
+          "size": 60637483,
+          "minOSVersion": "16.0",
+          "localizedDescription": "### i短剧 v1.0.15\n\n本版本为热修版本，重点修复 **WebDAV Sync v2 大体积书源/附件同步时触发 OOM（`本机同步段无法生成：Failed to allocate ... until OOM`）** 与峰值内存放大问题。\n\n#### Sync v2 同步内存优化与 OOM 修复（Android / iOS）\n- **消除 `prefs` 段全量深拷贝**：修复 Android `SyncV2Archive.prefsOf()` 与 iOS `Sync2Archive.prefsData()` 先序列化整份含数十 MB Base64 书源/插件/附件的归档再删字段导致的巨额单次连续内存分配，改为仅按顶层 `prefs` 键浅拷贝后规范化编码。\n- **压低 Android 双向同步峰值堆内存**：\n  - `SyncV2Flow` 按阶段拆分协程帧，完成远端合并恢复后立即释放云端 `remote.root`，完成分段后立即释放本机归档 `root`，避免多份大附件同时常驻堆内。\n  - `SyncMergeSession.localDoc()` 仅提取三方合并所需字段，跳过未读取的插件/小说/TVBox 附件；Sync v2 导出直接跳过默认排除的 `novel-local.txt` 与 TVBox `.jar` 文件（本地手动 `.idjbackup` 备份不受影响）。\n  - `IdjsFileSet.encode()` 改为预先计算精确字节数并一次性分配单个输出缓冲区，消除大文件集写入时的反复翻倍扩容拷贝。\n  - 为 Android 清单启用 `android:largeHeap=\"true\"`，提高重度书源与多插件用户的同步内存余量。\n\n---\n- **iOS**：包内版本 1.0.15 build 16（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：1079a25dfdc1d99ea4c38d9c86298290d755f64a\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/47628585730"
+        },
+        {
+          "version": "1.0.14",
+          "buildVersion": "15",
+          "date": "2026-12-06T07:17:51Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.14-release/STV-1.0.14b15-unsigned.ipa",
+          "size": 60637231,
+          "minOSVersion": "16.0",
+          "localizedDescription": "### i短剧 v1.0.14\n\n本版本带来 **Android 原生 TDLib Telegram 客户端接入**、**三端 TVBox 多仓直播源支持**、**三端音乐自动切源与沉浸全屏覆盖**，并重点修复 **iOS 播放中突然黑屏**、**偶发 `-1004` / `MPV (-17)` 代理异常**、**长时播放音画不同步**、**Android 6 TLS 与国内更新加速镜像**、**红果云端进度同步** 及多项四端播放/TV 交互问题。\n\n#### iOS 播放器黑屏自愈、本地代理与音画同步加固（#87 / #94）\n- **修复短剧播放中黑屏但声音/弹幕继续（#87）**：加固短剧竖屏 `EpisodeFeed` 与 `stage` 层级防止非当前页纯黑遮罩盖住视频层；修复 `MPVPlayerEngine` 进后台与停止切集后 `vid=\"no\"` 残留及后台 Metal 重建竞态；新增 `AVPlayer` / `MPV` 渲染面健康检测与运行期黑屏 Watchdog，播放中途画面脱离时先原地无感自愈（重绑 `AVPlayerLayer` / 重建 MoltenVK VO），持续异常则保留当前时间戳自动切内核或原地重开。\n- **修复偶发 `-1004` 与 `MPV unrecognized file format (-17)`**：加固 `LocalHLSProxy` 与 TVBox `LocalProxy` 监听保活、TCP FIN 半关闭与伪装图片头剥离，拒绝非 M3U8 错误页返回 `502` 避免透传给播放器；`MPVPlayerEngine` 兼容大小写 HTTP 请求头并隔离切集残余事件；本地代理端口断开时自动重建端口并无缝续播。\n- **横竖屏与长时音画同步（#94）**：优化 MPV 横竖屏切换防重缓冲与防自动熄屏；三端统一加固长时播放音画同步（MPV `video-sync=audio` + `autosync=30` + `audio-stream-silence`，Android 禁用易漂移的 OEM `AudioTrack` 倍速参数并启用网络唤醒锁，AVPlayer 续播与切换对齐时间基）。\n\n#### Android 原生 TDLib、旧设备兼容与 TV 模式优化（#88 / #90 / #92 / #93 / #95）\n- **原生 TDLib 客户端与流媒体播放**：Android 接入官方 TDLib 1.8.71（`io.github.tdlib-android:core:0.1.4`，支持 API 21+ 与 16KB 页对齐），补齐 Telegram 账号登录/二步验证、对话列表、机器人检索、原生 Media3 流式分片播放与 Coil 图片加载，并与公开频道预览平滑回退。\n- **Android 6 TLS 兼容与国内镜像加速更新（#88 / #92）**：修复 Android 6 及旧机安装插件/拉取订阅时的 TLS 握手与证书链问题；新增可配置的 GitHub 更新加速镜像（支持快捷预设，下载强制校验官方 SHA-256 与签名），补齐旧设备同步保护与弱网兜底。\n- **TV 模式触屏安全退出与交互优化（#90 / #93 / #95）**：非电视触屏设备进入 TV 模式前增加二次确认提示，并在 TV 界面右上角常驻可点按的「返回手机版」入口；支持触屏直接点击 TV 焦点控件；优化换源搜索关键词相关性过滤与排序（#93），修复图文详情裁切与漫画返回状态丢失（#95）。\n\n#### 红果观看进度同步、TVBox 多仓直播与音乐体验升级（#89 / #96）\n- **红果观看进度双向同步与清空保护（#89）**：配套红果插件升级至 `v2.0.17`（修复 `series_detail` 集数映射与播放进度上报），三端客户端同步修复剧集级进度合并与「清空本地历史」后被云端旧记录瞬间恢复的问题。\n- **三端 TVBox 多仓直播（#96）**：iOS、Android 与 PC 桌面端均支持解析并展示多仓 / 多组 `lives` 直播源，可在直播页自由切换不同直播源与分组频道。\n- **三端音乐自动切源与沉浸全屏覆盖**：支持多音源解析失败时自动依次回退其他音源，并在播放面板内提供快捷换源入口无需跳回设置页；修复 iOS / Android 音乐全屏播放面板未覆盖顶部状态栏与底部导航栏区域的问题。\n\n---\n- **iOS**：包内版本 1.0.14 build 15（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：8c7bea88f4dc6c8352c81f448fd6e86efa079bd5\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/47620063216"
+        },
         {
           "version": "1.0.13",
           "buildVersion": "14",
@@ -417,8 +436,7 @@
           "minOSVersion": "16.0",
           "localizedDescription": "### i短剧 v1.0.0 正式版\n\n全新 `1.0.0` 正式起点：应用本体为**纯净插件驱动空壳**（不内置任何第三方片源、漫画源、音乐源或 `.idjplugin` 预装包），所有内容能力均由用户自行导入插件、书源或自定义源驱动。\n\n#### 核心能力\n- **纯净空壳与多协议插件生态（双端）**\n  - 支持 `idj1` 插件格式（短剧 / 视频 / 漫画 / 音乐，支持文件导入、URL 安装、订阅列表一键安装、插件内登录态与受控 `cookieShare` 共享）。\n  - 音乐模块支持 `idj1` 音乐插件、**洛雪音乐（LX Music）音源脚本**（含高品质/无损/Hi-Res/Master 音质与多平台映射）以及 **MusicFree 插件协议**（支持单插件 JS 与 `plugins.json` 订阅源）。\n  - 小说模块完整兼容「阅读 Legado」书源（含发现好书、正文净化、JS 规则、目录瞬时跳转与多翻页模式）。\n- **TVBox & 苹果 CMS 可选配置与 Android JAR 安全隔离**\n  - 底部 TVBox 入口与苹果 CMS 源默认关闭，可在「我的 → 片源与模块管理」按需开启。\n  - Android 端默认关闭第三方 TVBox `.jar` 代码执行，开启后强制运行于 `SandboxedJarContext` 隔离笼，并默认拦截内置 `.so` / ELF 二进制的 JAR，提供一键清理隔离笼与历史 `.so` 残留工具。\n- **跨平台同步、备份与体验打磨（双端）**\n  - 支持 WebDAV 同步与无损 `.idjbackup` 备份/恢复（覆盖收藏、播放进度、已安装插件与源配置）。\n  - 统一优化双端播放器、同系列剧集季数识别排序、内容过滤词表用户自定义，以及平板大屏自适应布局。\n  - Android 端恢复应用内检查更新，版本以 `1.0.0`（`versionCode 100`）作为全新起点。\n\n> **升级提示**：本次正式版将 Android `versionCode` 重置为 `100`；若设备曾安装旧版 `1.5/1.6` 测试包，请先在旧版导出 `.idjbackup` 备份并卸载旧版，再安装 `v1.0.0-release` 导入恢复数据。\n\n---\n包内版本为 1.0.0 build 1。IPA 未签名（最低 iOS 16），请自行重签侧载。\n\n请选择 Assets 中的 APK / IPA，不要下载 Source code。SHA-256 见附件。\n构建源码：cf83fb8792ec44b50df1edf2ba50054bdc9822b8\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/46367039446"
         }
-      ],
-      "iconURL": "https://raw.githubusercontent.com/my-name-is-alan/iDuanJu/main/STV/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png"
+      ]
     },
     {
       "name": "HGhubX",
@@ -429,6 +447,30 @@
       "tintColor": "#2563EB",
       "iconURL": "https://raw.githubusercontent.com/zxsos/HGhubX/main/src-tauri/icons/icon.png",
       "versions": [
+        {
+          "version": "3.5.7",
+          "buildVersion": "3.5.7",
+          "date": "2026-12-06T17:36:13Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.5.7/HGhubX_3.5.7_ios.ipa",
+          "size": 6253778,
+          "localizedDescription": "HGhubX 3.5.7 iOS 正式版。上游 IPA 未签名，安装前需自行签名。"
+        },
+        {
+          "version": "3.5.5",
+          "buildVersion": "3.5.5",
+          "date": "2026-12-06T14:33:25Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.5.5/HGhubX_3.5.5_ios.ipa",
+          "size": 6202419,
+          "localizedDescription": "HGhubX 3.5.5 iOS 正式版。上游 IPA 未签名，安装前需自行签名。"
+        },
+        {
+          "version": "3.5.4",
+          "buildVersion": "3.5.4",
+          "date": "2026-12-06T08:24:15Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.5.4/HGhubX_3.5.4_ios.ipa",
+          "size": 6137346,
+          "localizedDescription": "HGhubX 3.5.4 iOS 正式版。上游 IPA 未签名，安装前需自行签名。"
+        },
         {
           "version": "3.5.3",
           "buildVersion": "3.5.3",
