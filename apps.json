@@ -280,7 +280,8 @@
           "minOSVersion": "15.0",
           "localizedDescription": "## 📝 更新日志\n## [v3.0.12]\n\n##### v2更新至v3前请先备份好数据以避免数据丢失，更新后可在设置中打开回退开关添加首页和排行版界面\n\n### 功能更新\n\n- 添加自定义导出目录功能（IOS不支持）\n\n### bug修复\n\n- 修复部分插件无法正常工作的问题\n- 优化旧版首页加载逻辑，减少出错概率，优化报错信息\n\n### 优化\n\n- 优化书架长按菜单显示效果，避免部分设备无法正常显示\n- 优化阅读页从右往左的双页模式拼接逻辑，优化鼠标滚轮翻页体验\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n| **Windows** | [windows-installer-v3.0.12.exe](https://github.com/deretame/Breeze/releases/download/v3.0.12/windows-installer-v3.0.12.exe) |\n| **macOS** | [Breeze-macOS-v3.0.12.dmg](https://github.com/deretame/Breeze/releases/download/v3.0.12/Breeze-macOS-v3.0.12.dmg) |\n| **Android** | [app-arm64-v8a-release-v3.0.12.apk](https://github.com/deretame/Breeze/releases/download/v3.0.12/app-arm64-v8a-release-v3.0.12.apk) |\n| **iOS** | [Breeze-iOS-v3.0.12.ipa](https://github.com/deretame/Breeze/releases/download/v3.0.12/Breeze-iOS-v3.0.12.ipa) |\n| **Linux** | [breeze-v3.0.12.flatpak](https://github.com/deretame/Breeze/releases/download/v3.0.12/breeze-v3.0.12.flatpak) |\n\n> 💡 **不知道该下载哪个文件？**\n> 请查看 [详细安装指南](https://github.com/deretame/Breeze#-%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85)。"
         }
-      ]
+      ],
+      "iconURL": "https://raw.githubusercontent.com/breeze-project-org/Breeze/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png"
     },
     {
       "name": "i短剧",
@@ -416,7 +417,8 @@
           "minOSVersion": "16.0",
           "localizedDescription": "### i短剧 v1.0.0 正式版\n\n全新 `1.0.0` 正式起点：应用本体为**纯净插件驱动空壳**（不内置任何第三方片源、漫画源、音乐源或 `.idjplugin` 预装包），所有内容能力均由用户自行导入插件、书源或自定义源驱动。\n\n#### 核心能力\n- **纯净空壳与多协议插件生态（双端）**\n  - 支持 `idj1` 插件格式（短剧 / 视频 / 漫画 / 音乐，支持文件导入、URL 安装、订阅列表一键安装、插件内登录态与受控 `cookieShare` 共享）。\n  - 音乐模块支持 `idj1` 音乐插件、**洛雪音乐（LX Music）音源脚本**（含高品质/无损/Hi-Res/Master 音质与多平台映射）以及 **MusicFree 插件协议**（支持单插件 JS 与 `plugins.json` 订阅源）。\n  - 小说模块完整兼容「阅读 Legado」书源（含发现好书、正文净化、JS 规则、目录瞬时跳转与多翻页模式）。\n- **TVBox & 苹果 CMS 可选配置与 Android JAR 安全隔离**\n  - 底部 TVBox 入口与苹果 CMS 源默认关闭，可在「我的 → 片源与模块管理」按需开启。\n  - Android 端默认关闭第三方 TVBox `.jar` 代码执行，开启后强制运行于 `SandboxedJarContext` 隔离笼，并默认拦截内置 `.so` / ELF 二进制的 JAR，提供一键清理隔离笼与历史 `.so` 残留工具。\n- **跨平台同步、备份与体验打磨（双端）**\n  - 支持 WebDAV 同步与无损 `.idjbackup` 备份/恢复（覆盖收藏、播放进度、已安装插件与源配置）。\n  - 统一优化双端播放器、同系列剧集季数识别排序、内容过滤词表用户自定义，以及平板大屏自适应布局。\n  - Android 端恢复应用内检查更新，版本以 `1.0.0`（`versionCode 100`）作为全新起点。\n\n> **升级提示**：本次正式版将 Android `versionCode` 重置为 `100`；若设备曾安装旧版 `1.5/1.6` 测试包，请先在旧版导出 `.idjbackup` 备份并卸载旧版，再安装 `v1.0.0-release` 导入恢复数据。\n\n---\n包内版本为 1.0.0 build 1。IPA 未签名（最低 iOS 16），请自行重签侧载。\n\n请选择 Assets 中的 APK / IPA，不要下载 Source code。SHA-256 见附件。\n构建源码：cf83fb8792ec44b50df1edf2ba50054bdc9822b8\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/46367039446"
         }
-      ]
+      ],
+      "iconURL": "https://raw.githubusercontent.com/my-name-is-alan/iDuanJu/main/STV/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png"
     }
   ]
 }
