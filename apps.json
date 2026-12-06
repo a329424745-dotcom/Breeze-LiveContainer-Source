@@ -419,6 +419,89 @@
         }
       ],
       "iconURL": "https://raw.githubusercontent.com/my-name-is-alan/iDuanJu/main/STV/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png"
+    },
+    {
+      "name": "HGhubX",
+      "bundleIdentifier": "com.hghubx.app",
+      "developerName": "zxsos",
+      "subtitle": "跨平台纯壳视频客户端",
+      "localizedDescription": "HGhubX 是跨平台纯壳客户端，不内置视频源，支持用户按需导入插件与站点订阅。上游 iOS IPA 未签名，需自行签名后安装。仅供非商业学习与个人使用；请遵守项目使用须知及所在地法律。",
+      "tintColor": "#2563EB",
+      "iconURL": "https://raw.githubusercontent.com/zxsos/HGhubX/main/src-tauri/icons/icon.png",
+      "versions": [
+        {
+          "version": "3.5.3",
+          "buildVersion": "3.5.3",
+          "date": "2026-12-06T06:48:32Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.5.3/HGhubX_3.5.3_ios.ipa",
+          "size": 6108530,
+          "localizedDescription": "HGhubX 3.5.3 iOS 正式版。上游 IPA 未签名，安装前需自行签名。"
+        },
+        {
+          "version": "3.4.1",
+          "buildVersion": "3.4.1",
+          "date": "2026-12-04T23:11:15Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.4.1/HGhubX_3.4.1_ios.ipa",
+          "size": 5519883,
+          "localizedDescription": "HGhubX 3.4.1 iOS 正式版。上游 IPA 未签名，安装前需自行签名。"
+        },
+        {
+          "version": "3.3.1",
+          "buildVersion": "3.3.1",
+          "date": "2026-12-02T02:53:45Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.3.1/HGhubX_3.3.1_ios.ipa",
+          "size": 5353722,
+          "localizedDescription": "HGhubX 3.3.1 iOS 正式版。上游 IPA 未签名，安装前需自行签名。"
+        },
+        {
+          "version": "3.3.0",
+          "buildVersion": "3.3.0",
+          "date": "2026-11-30T22:01:11Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.3.0/HGhubX_3.3.0_ios.ipa",
+          "size": 5341310,
+          "localizedDescription": "HGhubX 3.3.0 iOS 正式版。上游 IPA 未签名，安装前需自行签名。"
+        },
+        {
+          "version": "3.2.1",
+          "buildVersion": "3.2.1",
+          "date": "2026-11-29T15:39:47Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.2.1/HGhubX_3.2.1_ios.ipa",
+          "size": 5324985,
+          "localizedDescription": "HGhubX 3.2.1 iOS 正式版。上游 IPA 未签名，安装前需自行签名。"
+        },
+        {
+          "version": "3.2.0",
+          "buildVersion": "3.2.0",
+          "date": "2026-11-28T14:12:09Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.2.0/HGhubX_3.2.0_ios.ipa",
+          "size": 5320793,
+          "localizedDescription": "HGhubX 3.2.0 iOS 正式版。上游 IPA 未签名，安装前需自行签名。"
+        },
+        {
+          "version": "3.1.2",
+          "buildVersion": "3.1.2",
+          "date": "2026-11-27T19:01:14Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.1.2/HGhubX_3.1.2_ios.ipa",
+          "size": 5216729,
+          "localizedDescription": "HGhubX 3.1.2 iOS 正式版。上游 IPA 未签名，安装前需自行签名。"
+        },
+        {
+          "version": "3.1.1",
+          "buildVersion": "3.1.1",
+          "date": "2026-11-27T14:18:54Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.1.1/HGhubX_3.1.1_ios.ipa",
+          "size": 5196736,
+          "localizedDescription": "HGhubX 3.1.1 iOS 正式版。上游 IPA 未签名，安装前需自行签名。"
+        },
+        {
+          "version": "3.0.0",
+          "buildVersion": "3.0.0",
+          "date": "2026-11-26T14:16:54Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.0.0/HGhubX_3.0.0_ios.ipa",
+          "size": 4865415,
+          "localizedDescription": "HGhubX 3.0.0 iOS 正式版。上游 IPA 未签名，安装前需自行签名。"
+        }
+      ]
     }
   ]
 }
