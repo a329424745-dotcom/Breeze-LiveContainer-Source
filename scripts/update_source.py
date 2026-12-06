@@ -131,8 +131,8 @@ def build_iduanju():
 
 def build_hghubx():
     versions = []
-    tag_re = re.compile(r"^v(\\d+(?:\\.\\d+){1,3})$")
-    ipa_re = re.compile(r"^HGhubX_(\\d+(?:\\.\\d+){1,3})_ios\\.ipa$", re.IGNORECASE)
+    tag_re = re.compile(r"^v(\d+(?:\.\d+){1,3})$")
+    ipa_re = re.compile(r"^HGhubX_(\d+(?:\.\d+){1,3})_ios\.ipa$", re.IGNORECASE)
 
     for release in fetch_releases(REPOSITORIES["hghubx"]):
         if release.get("draft") or release.get("prerelease"):
