@@ -1,0 +1,286 @@
+{
+  "name": "Breeze LiveContainer Source",
+  "identifier": "a329424745-dotcom.Breeze-LiveContainer-Source",
+  "apps": [
+    {
+      "name": "Breeze",
+      "bundleIdentifier": "com.zephyr.breeze",
+      "developerName": "deretame",
+      "subtitle": "使用 Flutter 开发的插件化漫画阅读器",
+      "localizedDescription": "Breeze 是一款跨平台漫画阅读器，漫画源以插件形式提供，支持本地阅读与云收藏。此软件源自动跟踪上游 GitHub 稳定版 iOS IPA。",
+      "tintColor": "#E03030",
+      "versions": [
+        {
+          "version": "3.1.3",
+          "buildVersion": "3.1.3",
+          "date": "2026-12-06T05:42:29Z",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/Breeze-iOS-v3.1.3.ipa",
+          "size": 28853719,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## 📝 更新日志\n## [v3.1.3]\n\n### 功能更新\n\n- 漫画列表筛选面板新增固定「跳转页面」功能，支持直接输入页码跳转\n- 漫画下载支持批量选章与指定目标文件夹，下载任务页支持按漫画分组展示\n- 漫画封面新增本地收藏星标，可在外观设置中通过「封面收藏标记」开关控制显示\n- 阅读器章节选择弹窗新增正序 / 倒序切换\n- 阅读设置新增「章节衔接卡片」开关，并优化卡片在不同屏幕下的视觉适配\n- 鸿蒙端新增图像超分（waifu2x）支持\n\n### 修复\n\n- 修复标题栏与阅读页页数弹窗的文字显示错误\n- 修复书架文件夹选择器与书架列表显示顺序不一致的问题\n- 修复关于页版本加载会等待贡献者列表网络请求的问题\n- 修复手机底部弹窗与筛选面板的底部安全区、导航遮罩及拖动关闭问题 by [wCSnDb](https://github.com/wCSnDb)\n- 修复发现页账号头像内缩与顶部状态栏色差问题 by [wCSnDb](https://github.com/wCSnDb)\n- 修复搜索框聚焦跳动、书架就地编辑搜索词与空文件夹下多选工具栏不可用等问题 by [wCSnDb](https://github.com/wCSnDb)\n\n### 优化\n\n- 漫画详情页的章节已读状态改为实时刷新，阅读返回后即刻更新\n- 多选悬浮操作栏改为单行可横向滚动布局，避免窄屏下换行遮挡内容\n- 优化平板端侧边导航栏尺寸与触控热区\n- 优化插件调用与本地数据读写性能\n\n### ui调整\n\n- 默认主题色调整为「晴空」（本次升级会自动切为晴空主题并关闭动态取色，可在外观设置中随时重新修改）\n- 优化漫画详情页排版，去除多层卡片嵌套、改进桌面端宽屏双栏展示，并将收藏按钮文案统一为「收藏」与「云收藏」\n- 为简略与详情模式下的漫画卡片及文件夹卡片统一添加投影效果\n- 调整搜索结果栏、插件管理卡片、下拉框与标签指示线等界面细节 by [wCSnDb](https://github.com/wCSnDb)\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n| **Windows** | [windows-installer-v3.1.3.exe](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/windows-installer-v3.1.3.exe) |\n| **macOS** | [Breeze-macOS-v3.1.3.dmg](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/Breeze-macOS-v3.1.3.dmg) |\n| **Android** | [app-arm64-v8a-release-v3.1.3.apk](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/app-arm64-v8a-release-v3.1.3.apk) |\n| **iOS** | [Breeze-iOS-v3.1.3.ipa](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/Breeze-iOS-v3.1.3.ipa) |\n| **Linux** | [breeze-v3.1.3.flatpak](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/breeze-v3.1.3.flatpak) |\n| **Linux (DEB)** | [breeze_3.1.3_amd64-v3.1.3.deb](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/breeze_3.1.3_amd64-v3.1.3.deb) |\n| **HarmonyOS** | [Breeze-ohos-arm64-v3.1.3.hap](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/Breeze-ohos-arm64-v3.1.3.hap) |\n\n> 💡 **不知道该下载哪个文件？**\n> 请查看 [详细安装指南](https://github.com/breeze-project-org/Breeze#-%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85)。"
+        },
+        {
+          "version": "3.1.2",
+          "buildVersion": "3.1.2",
+          "date": "2026-12-01T15:26:28Z",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.2/Breeze-iOS-v3.1.2.ipa",
+          "size": 27840901,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## 📝 更新日志\n## [v3.1.2]\n\n### 功能更新\n\n- 手机端书架筛选新增「网格列数」设置，支持选择自动或固定每行 2 / 3 / 4 / 5 列\n- 阅读器章节选择弹窗支持点击遮罩关闭，手机端支持下滑关闭\n\n### 修复\n\n- 修复开启插件同步后导致同步失败的问题\n- 修复搜索图源选择与聚合搜索中仍显示已禁用插件的问题\n- 修复阅读器顶栏返回按钮缺失的问题\n- 修复平板端侧边导航栏未避开顶部状态栏安全区的问题\n- 修复底部安全区重复留白及插件商店、评论区底部背景未铺到底的问题\n- 修复漫画详情页元数据标签胶囊与可点击标签高度未对齐的问题\n\n### 优化\n\n- 移动端界面接入按屏幕尺寸自适应的字号、图标与控件尺度，改善观感与触控体验\n\n### ui调整\n\n- 统一首页、云收藏与书架的顶栏及下划线标签栏样式，并对调发现页顶部搜索与排序按钮位置\n\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n| **Windows** | [windows-installer-v3.1.2.exe](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.2/windows-installer-v3.1.2.exe) |\n| **macOS** | [Breeze-macOS-v3.1.2.dmg](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.2/Breeze-macOS-v3.1.2.dmg) |\n| **Android** | [app-arm64-v8a-release-v3.1.2.apk](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.2/app-arm64-v8a-release-v3.1.2.apk) |\n| **iOS** | [Breeze-iOS-v3.1.2.ipa](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.2/Breeze-iOS-v3.1.2.ipa) |\n| **Linux** | [breeze-v3.1.2.flatpak](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.2/breeze-v3.1.2.flatpak) |\n| **Linux (DEB)** | [breeze_3.1.2_amd64-v3.1.2.deb](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.2/breeze_3.1.2_amd64-v3.1.2.deb) |\n| **HarmonyOS** | [Breeze-ohos-arm64-v3.1.2.hap](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.2/Breeze-ohos-arm64-v3.1.2.hap) |\n\n> 💡 **不知道该下载哪个文件？**\n> 请查看 [详细安装指南](https://github.com/breeze-project-org/Breeze#-%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85)。"
+        },
+        {
+          "version": "3.1.1",
+          "buildVersion": "3.1.1",
+          "date": "2026-11-30T09:52:33Z",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.1/Breeze-iOS-v3.1.1.ipa",
+          "size": 27816907,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## 📝 更新日志\n## [v3.1.1]\n\n### 功能更新\n\n- 书架文件夹支持显示封面，默认使用最新加入的漫画封面，也可手动从文件夹内挑选封面\n- 书架筛选新增「不显示文件夹」开关，开启后可直接平铺展示所有漫画\n- 搜索历史支持按当前输入内容实时模糊过滤（支持忽略大小写与简繁匹配）\n- 新增评论区屏蔽词功能，可在设置中添加关键词，自动过滤包含屏蔽词的评论与楼中楼回复\n- 完善云同步功能：\n  - 优化设置同步逻辑\n  - 支持自定义同步密钥，并在密钥不匹配时给出提示与手动覆盖确认\n  - 调整手上上传下载逻辑，调整为与自动同步逻辑一致\n  - 已读章节状态纳入云同步\n\n### 修复\n\n- 修复部分 32 位安卓设备无法正常使用的问题\n- 修复移动端滚动条无法直接拖动的问题\n- 修复进入书架子文件夹后返回上级目录时滚动位置重置的问题\n- 修复书架文件夹未将子文件夹内的漫画计入总数的问题\n- 修复部分情况下自动同步触发异常报错的问题\n\n### 优化\n\n- 优化性能\n- 优化首页与云收藏页切换漫画源的交互体验（窄屏支持右下角浮空胶囊滑动快切与自动隐藏，宽屏顶栏展示漫画源图标）\n- 优化搜索历史、弹出菜单、悬浮操作按钮与插件卡片的交互细节与多端适配\n\n### ui调整\n\n- 修改ui样式\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n| **Windows** | [windows-installer-v3.1.1.exe](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.1/windows-installer-v3.1.1.exe) |\n| **macOS** | [Breeze-macOS-v3.1.1.dmg](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.1/Breeze-macOS-v3.1.1.dmg) |\n| **Android** | [app-arm64-v8a-release-v3.1.1.apk](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.1/app-arm64-v8a-release-v3.1.1.apk) |\n| **iOS** | [Breeze-iOS-v3.1.1.ipa](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.1/Breeze-iOS-v3.1.1.ipa) |\n| **Linux** | [breeze-v3.1.1.flatpak](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.1/breeze-v3.1.1.flatpak) |\n| **Linux (DEB)** | [breeze_3.1.1_amd64-v3.1.1.deb](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.1/breeze_3.1.1_amd64-v3.1.1.deb) |\n| **HarmonyOS** | [Breeze-ohos-arm64-v3.1.1.hap](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.1/Breeze-ohos-arm64-v3.1.1.hap) |\n\n> 💡 **不知道该下载哪个文件？**\n> 请查看 [详细安装指南](https://github.com/breeze-project-org/Breeze#-%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85)。"
+        },
+        {
+          "version": "3.1.0",
+          "buildVersion": "3.1.0",
+          "date": "2026-11-21T13:52:36Z",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.0/Breeze-iOS-v3.1.0.ipa",
+          "size": 27861953,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## 📝 更新日志\r\n## [v3.1.0]\r\n\r\n### 功能更新\r\n\r\n- 添加鸿蒙（HarmonyOS NEXT）支持\r\n- 添加导入外部漫画功能，支持文件夹与 CBZ / CBR / CB7 / CBT 等压缩包\r\n- 编辑已下载漫画时支持导入章节与图片、编辑分卷\r\n- 外观设置新增「漫画详情页」样式，可分别隐藏点赞、评论、本地收藏与云收藏按钮\r\n- 新增显示滚动条与滚动条常驻开关\r\n- 同步设置支持自定义自动同步间隔\r\n- 阅读设置新增「条漫放大后连续滚动」实验性开关 by [0kitasan](https://github.com/0kitasan)\r\n\r\n### 修复\r\n\r\n- 修复书架文件夹的漫画数量不随来源筛选变化的问题\r\n- 修复下载任务重启后进度丢失的问题\r\n- 修复不包含下载内容的备份无法导入的问题\r\n\r\n### 优化\r\n\r\n- 优化插件启动速度\r\n- 优化内存占用\r\n\r\n### ui调整\r\n\r\n- 调整部分ui样式\r\n\r\n### 杂项\r\n\r\n- 数据存储全面迁移到 SQLite\r\n\r\n---\r\n\r\n### 📦 推荐下载\r\n| 平台 | 下载链接 |\r\n| :--- | :--- |\r\n| **Windows** | [windows-installer-v3.1.0.exe](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.0/windows-installer-v3.1.0.exe) |\r\n| **macOS** | [Breeze-macOS-v3.1.0.dmg](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.0/Breeze-macOS-v3.1.0.dmg) |\r\n| **Android** | [app-arm64-v8a-release-v3.1.0.apk](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.0/app-arm64-v8a-release-v3.1.0.apk) |\r\n| **iOS** | [Breeze-iOS-v3.1.0.ipa](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.0/Breeze-iOS-v3.1.0.ipa) |\r\n| **Linux** | [breeze-v3.1.0.flatpak](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.0/breeze-v3.1.0.flatpak) |\r\n| **Linux (DEB)** | [breeze_3.1.0_amd64-v3.1.0.deb](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.0/breeze_3.1.0_amd64-v3.1.0.deb) |\r\n| **HarmonyOS** | [Breeze-ohos-arm64-v3.1.0.hap](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.0/Breeze-ohos-arm64-v3.1.0.hap) |\r\n\r\n> 💡 **不知道该下载哪个文件？**\r\n> 请查看 [详细安装指南](https://github.com/breeze-project-org/Breeze#-%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85)。"
+        },
+        {
+          "version": "3.0.38",
+          "buildVersion": "3.0.38",
+          "date": "2026-11-15T09:03:41Z",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.0.38/Breeze-iOS-v3.0.38.ipa",
+          "size": 27173399,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## 📝 更新日志\r\n## [v3.0.38]\r\n\r\n### 功能更新\r\n\r\n- 添加编辑已下载漫画的功能\r\n- 添加章节已读标记\r\n- 移动端阅读新增「横屏自动双页」功能\r\n- 新增「内网拦截」开关\r\n- 更新弹窗支持「一周内不再提醒」\r\n- 新增「显示搜索书签」开关\r\n- 追更与更新日志新增 NEW 提示\r\n- 插件筛选面板新增下拉框支持\r\n- 添加doh支持\r\n- 网络层支持域名前置（IP 直连 / SNI 绕过）与 ECH，改善部分图源的连通性 with [daiwenwen3](https://github.com/daiwenwen3)\r\n\r\n### 修复\r\n\r\n- 修复导入漫画时失败的问题\r\n\r\n### 优化\r\n\r\n- 优化部分性能\r\n- 调整部分文本与ui样式\r\n\r\n### 杂项\r\n\r\n- 重做Windows安装器\r\n\r\n---\r\n\r\n### 📦 推荐下载\r\n| 平台 | 下载链接 |\r\n| :--- | :--- |\r\n| **Windows** | [windows-installer-v3.0.38.exe](https://github.com/breeze-project-org/Breeze/releases/download/v3.0.38/windows-installer-v3.0.38.exe) |\r\n| **macOS** | [Breeze-macOS-v3.0.38.dmg](https://github.com/breeze-project-org/Breeze/releases/download/v3.0.38/Breeze-macOS-v3.0.38.dmg) |\r\n| **Android** | [app-arm64-v8a-release-v3.0.38.apk](https://github.com/breeze-project-org/Breeze/releases/download/v3.0.38/app-arm64-v8a-release-v3.0.38.apk) |\r\n| **iOS** | [Breeze-iOS-v3.0.38.ipa](https://github.com/breeze-project-org/Breeze/releases/download/v3.0.38/Breeze-iOS-v3.0.38.ipa) |\r\n| **Linux** | [breeze-v3.0.38.flatpak](https://github.com/breeze-project-org/Breeze/releases/download/v3.0.38/breeze-v3.0.38.flatpak) |\r\n| **Linux (DEB)** | [breeze_3.0.38_amd64-v3.0.38.deb](https://github.com/breeze-project-org/Breeze/releases/download/v3.0.38/breeze_3.0.38_amd64-v3.0.38.deb) |\r\n\r\n> 💡 **不知道该下载哪个文件？**\r\n> 请查看 [详细安装指南](https://github.com/breeze-project-org/Breeze#-%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85)。"
+        },
+        {
+          "version": "3.0.37",
+          "buildVersion": "3.0.37",
+          "date": "2026-10-31T09:28:32Z",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.0.37/Breeze-iOS-v3.0.37.ipa",
+          "size": 26431983,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## 📝 更新日志\r\n## [v3.0.37]\r\n\r\n### 功能更新\r\n\r\n- 添加关闭首页和云收藏页的功能\r\n- 漫画详情页长按收藏按钮现可选择收藏夹\r\n- 添加本地收藏后自动云收藏的开关\r\n- 添加滑动验证码支持\r\n- 移动平台阅读设置添加显示状态栏功能\r\n- 添加搜索书签 with [AdySnowflake](https://github.com/AdySnowflake)\r\n\r\n### 修复\r\n\r\n- 修复自定义插件顺序无效的问题\r\n\r\n### 优化\r\n\r\n- 首页添加常驻搜索按钮\r\n- 优化报错显示\r\n- 优化部分文本\r\n\r\n---\r\n\r\n### 📦 推荐下载\r\n| 平台 | 下载链接 |\r\n| :--- | :--- |\r\n| **Windows** | [windows-installer-v3.0.37.exe](https://github.com/breeze-project-org/Breeze/releases/download/v3.0.37/windows-installer-v3.0.37.exe) |\r\n| **macOS** | [Breeze-macOS-v3.0.37.dmg](https://github.com/breeze-project-org/Breeze/releases/download/v3.0.37/Breeze-macOS-v3.0.37.dmg) |\r\n| **Android** | [app-arm64-v8a-release-v3.0.37.apk](https://github.com/breeze-project-org/Breeze/releases/download/v3.0.37/app-arm64-v8a-release-v3.0.37.apk) |\r\n| **iOS** | [Breeze-iOS-v3.0.37.ipa](https://github.com/breeze-project-org/Breeze/releases/download/v3.0.37/Breeze-iOS-v3.0.37.ipa) |\r\n| **Linux** | [breeze-v3.0.37.flatpak](https://github.com/breeze-project-org/Breeze/releases/download/v3.0.37/breeze-v3.0.37.flatpak) |\r\n| **Linux (DEB)** | [breeze_3.0.37_amd64-v3.0.37.deb](https://github.com/breeze-project-org/Breeze/releases/download/v3.0.37/breeze_3.0.37_amd64-v3.0.37.deb) |\r\n\r\n> 💡 **不知道该下载哪个文件？**\r\n> 请查看 [详细安装指南](https://github.com/deretame/Breeze#-%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85)。"
+        },
+        {
+          "version": "3.0.36",
+          "buildVersion": "3.0.36",
+          "date": "2026-10-25T05:46:26Z",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.0.36/Breeze-iOS-v3.0.36.ipa",
+          "size": 26377539,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## 📝 更新日志\n## [v3.0.36]\n\n### 功能更新\n\n- 导航添加首页和云收藏页\n- 添加详情风格漫画列表\n- 添加默认章节倒序选项\n- 漫画详情页操作栏添加云收藏按钮\n\n### 优化\n\n- 优化书架多选操作体验\n- 优化性能\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n| **Windows** | [windows-installer-v3.0.36.exe](https://github.com/deretame/Breeze/releases/download/v3.0.36/windows-installer-v3.0.36.exe) |\n| **macOS** | [Breeze-macOS-v3.0.36.dmg](https://github.com/deretame/Breeze/releases/download/v3.0.36/Breeze-macOS-v3.0.36.dmg) |\n| **Android** | [app-arm64-v8a-release-v3.0.36.apk](https://github.com/deretame/Breeze/releases/download/v3.0.36/app-arm64-v8a-release-v3.0.36.apk) |\n| **iOS** | [Breeze-iOS-v3.0.36.ipa](https://github.com/deretame/Breeze/releases/download/v3.0.36/Breeze-iOS-v3.0.36.ipa) |\n| **Linux** | [breeze-v3.0.36.flatpak](https://github.com/deretame/Breeze/releases/download/v3.0.36/breeze-v3.0.36.flatpak) |\n| **Linux (DEB)** | [breeze_3.0.36_amd64-v3.0.36.deb](https://github.com/deretame/Breeze/releases/download/v3.0.36/breeze_3.0.36_amd64-v3.0.36.deb) |\n\n> 💡 **不知道该下载哪个文件？**\n> 请查看 [详细安装指南](https://github.com/deretame/Breeze#-%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85)。"
+        },
+        {
+          "version": "3.0.35",
+          "buildVersion": "3.0.35",
+          "date": "2026-10-18T05:23:12Z",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.0.35/Breeze-iOS-v3.0.35.ipa",
+          "size": 26309164,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## 📝 更新日志\n## [v3.0.35]\n\n### 功能更新\n\n- 章节目录添加分组支持\n- 评论添加复制，查看头像功能\n\n### 优化\n\n- 优化追更逻辑与追更页ui\n- 优化云收藏错误提示\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n| **Windows** | [windows-installer-v3.0.35.exe](https://github.com/deretame/Breeze/releases/download/v3.0.35/windows-installer-v3.0.35.exe) |\n| **macOS** | [Breeze-macOS-v3.0.35.dmg](https://github.com/deretame/Breeze/releases/download/v3.0.35/Breeze-macOS-v3.0.35.dmg) |\n| **Android** | [app-arm64-v8a-release-v3.0.35.apk](https://github.com/deretame/Breeze/releases/download/v3.0.35/app-arm64-v8a-release-v3.0.35.apk) |\n| **iOS** | [Breeze-iOS-v3.0.35.ipa](https://github.com/deretame/Breeze/releases/download/v3.0.35/Breeze-iOS-v3.0.35.ipa) |\n| **Linux** | [breeze-v3.0.35.flatpak](https://github.com/deretame/Breeze/releases/download/v3.0.35/breeze-v3.0.35.flatpak) |\n| **Linux (DEB)** | [breeze_3.0.35_amd64-v3.0.35.deb](https://github.com/deretame/Breeze/releases/download/v3.0.35/breeze_3.0.35_amd64-v3.0.35.deb) |\n\n> 💡 **不知道该下载哪个文件？**\n> 请查看 [详细安装指南](https://github.com/deretame/Breeze#-%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85)。"
+        },
+        {
+          "version": "3.0.34",
+          "buildVersion": "3.0.34",
+          "date": "2026-10-11T10:46:38Z",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.0.34/Breeze-iOS-v3.0.34.ipa",
+          "size": 26102438,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## 📝 更新日志\n## [v3.0.34]\n\n### 功能更新\n\n- 新增插件详情页，可查看插件介绍与作者信息\n- 优化登录功能，添加图像验证码支持\n- 追更页新增未读汇总与全部已读\n- 优化漫画独立设置功能\n- 漫画列表支持下拉刷新\n- 插件商店新增直达 GitHub 仓库按钮\n\n### 修复\n\n- 修复部分漫画详情页无法打开的问题\n- 修复禁漫部分图片加载异常的问题\n- 修复搜索栏浮层切换页面后仍悬浮的问题\n- 修复搜索框长按菜单异常收起的问题\n\n### 优化\n\n- 优化插件下载失败提示\n- 优化图片加载性能\n- 优化下载功能\n- 优化部分文本与ui样式\n\n### 杂项\n\n- 此版本起不再支持安卓7\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n| **Windows** | [windows-installer-v3.0.34.exe](https://github.com/deretame/Breeze/releases/download/v3.0.34/windows-installer-v3.0.34.exe) |\n| **macOS** | [Breeze-macOS-v3.0.34.dmg](https://github.com/deretame/Breeze/releases/download/v3.0.34/Breeze-macOS-v3.0.34.dmg) |\n| **Android** | [app-arm64-v8a-release-v3.0.34.apk](https://github.com/deretame/Breeze/releases/download/v3.0.34/app-arm64-v8a-release-v3.0.34.apk) |\n| **iOS** | [Breeze-iOS-v3.0.34.ipa](https://github.com/deretame/Breeze/releases/download/v3.0.34/Breeze-iOS-v3.0.34.ipa) |\n| **Linux** | [breeze-v3.0.34.flatpak](https://github.com/deretame/Breeze/releases/download/v3.0.34/breeze-v3.0.34.flatpak) |\n| **Linux (DEB)** | [breeze_3.0.34_amd64-v3.0.34.deb](https://github.com/deretame/Breeze/releases/download/v3.0.34/breeze_3.0.34_amd64-v3.0.34.deb) |\n\n> 💡 **不知道该下载哪个文件？**\n> 请查看 [详细安装指南](https://github.com/deretame/Breeze#-%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85)。"
+        },
+        {
+          "version": "3.0.33",
+          "buildVersion": "3.0.33",
+          "date": "2026-09-28T10:23:04Z",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.0.33/Breeze-iOS-v3.0.33.ipa",
+          "size": 26000157,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## 📝 更新日志\n## [v3.0.33]\n\n### 功能更新\n\n- 进度条跟随从右到左阅读方向反转\n- 添加墨水屏优化 by [dororo42](https://github.com/dororo42)\n\n### 修复\n\n- 修复搜索栏部分情况下无法正常搜索的问题\n- 修复低版本安卓闪退 by [dororo42](https://github.com/dororo42)\n\n### 优化\n\n- 优化搜索栏弹出逻辑\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n| **Windows** | [windows-installer-v3.0.33.exe](https://github.com/deretame/Breeze/releases/download/v3.0.33/windows-installer-v3.0.33.exe) |\n| **macOS** | [Breeze-macOS-v3.0.33.dmg](https://github.com/deretame/Breeze/releases/download/v3.0.33/Breeze-macOS-v3.0.33.dmg) |\n| **Android** | [app-arm64-v8a-release-v3.0.33.apk](https://github.com/deretame/Breeze/releases/download/v3.0.33/app-arm64-v8a-release-v3.0.33.apk) |\n| **iOS** | [Breeze-iOS-v3.0.33.ipa](https://github.com/deretame/Breeze/releases/download/v3.0.33/Breeze-iOS-v3.0.33.ipa) |\n| **Linux** | [breeze-v3.0.33.flatpak](https://github.com/deretame/Breeze/releases/download/v3.0.33/breeze-v3.0.33.flatpak) |\n| **Linux (DEB)** | [breeze_3.0.33_amd64-v3.0.33.deb](https://github.com/deretame/Breeze/releases/download/v3.0.33/breeze_3.0.33_amd64-v3.0.33.deb) |\n\n> 💡 **不知道该下载哪个文件？**\n> 请查看 [详细安装指南](https://github.com/deretame/Breeze#-%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85)。"
+        },
+        {
+          "version": "3.0.32",
+          "buildVersion": "3.0.32",
+          "date": "2026-09-27T06:03:46Z",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.0.32/Breeze-iOS-v3.0.32.ipa",
+          "size": 25995512,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## 📝 更新日志\n## [v3.0.32]\n\n### 功能更新\n\n- 下载功能重构\n- 新增反转左右方向键行为功能\n- 新增当前漫画专属设置\n- 收藏和下载添加按观看时间排序功能\n\n### 修复\n\n- 修复Windows安装器安装后无法删除的问题\n- 修复部分下载问题\n\n### 优化\n\n- 优化部分ui样式及操作逻辑\n- 优化性能\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n| **Windows** | [windows-installer-v3.0.32.exe](https://github.com/deretame/Breeze/releases/download/v3.0.32/windows-installer-v3.0.32.exe) |\n| **macOS** | [Breeze-macOS-v3.0.32.dmg](https://github.com/deretame/Breeze/releases/download/v3.0.32/Breeze-macOS-v3.0.32.dmg) |\n| **Android** | [app-arm64-v8a-release-v3.0.32.apk](https://github.com/deretame/Breeze/releases/download/v3.0.32/app-arm64-v8a-release-v3.0.32.apk) |\n| **iOS** | [Breeze-iOS-v3.0.32.ipa](https://github.com/deretame/Breeze/releases/download/v3.0.32/Breeze-iOS-v3.0.32.ipa) |\n| **Linux** | [breeze-v3.0.32.flatpak](https://github.com/deretame/Breeze/releases/download/v3.0.32/breeze-v3.0.32.flatpak) |\n| **Linux (DEB)** | [breeze_3.0.32_amd64-v3.0.32.deb](https://github.com/deretame/Breeze/releases/download/v3.0.32/breeze_3.0.32_amd64-v3.0.32.deb) |\n\n> 💡 **不知道该下载哪个文件？**\n> 请查看 [详细安装指南](https://github.com/deretame/Breeze#-%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85)。"
+        },
+        {
+          "version": "3.0.31",
+          "buildVersion": "3.0.31",
+          "date": "2026-09-13T05:29:41Z",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.0.31/Breeze-iOS-v3.0.31.ipa",
+          "size": 25767710,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## 📝 更新日志\n## [v3.0.31]\n\n### 功能更新\n\n- 新增双页无缝开关\n- 手机添加横版阅读模式\n- 添加 deb 打包 by [cookieidea](https://github.com/cookieidea)\n\n### 修复\n\n- 修复部分 webdav 提供商无法正常同步的问题 by [cookieidea](https://github.com/cookieidea)\n- 修复 iOS 无法正常选中文件的问题\n- 修复 Windows 始终获取定位的问题\n- 修复 Linux 下 flatpak 图片图标显示问题 by [cookieidea](https://github.com/cookieidea)\n- 修复 Linux 下关闭行为异常的问题 by [cookieidea](https://github.com/cookieidea)\n\n### 优化\n\n- 优化阅读体验\n- 优化双页模式拼页逻辑\n- 优化首页留白逻辑\n- 优化关于页贡献者获取逻辑 by [cookieidea](https://github.com/cookieidea)\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n| **Windows** | [windows-installer-v3.0.31.exe](https://github.com/deretame/Breeze/releases/download/v3.0.31/windows-installer-v3.0.31.exe) |\n| **macOS** | [Breeze-macOS-v3.0.31.dmg](https://github.com/deretame/Breeze/releases/download/v3.0.31/Breeze-macOS-v3.0.31.dmg) |\n| **Android** | [app-arm64-v8a-release-v3.0.31.apk](https://github.com/deretame/Breeze/releases/download/v3.0.31/app-arm64-v8a-release-v3.0.31.apk) |\n| **iOS** | [Breeze-iOS-v3.0.31.ipa](https://github.com/deretame/Breeze/releases/download/v3.0.31/Breeze-iOS-v3.0.31.ipa) |\n| **Linux** | [breeze-v3.0.31.flatpak](https://github.com/deretame/Breeze/releases/download/v3.0.31/breeze-v3.0.31.flatpak) |\n| **Linux (DEB)** | [breeze_3.0.31_amd64-v3.0.31.deb](https://github.com/deretame/Breeze/releases/download/v3.0.31/breeze_3.0.31_amd64-v3.0.31.deb) |\n\n> 💡 **不知道该下载哪个文件？**\n> 请查看 [详细安装指南](https://github.com/deretame/Breeze#-%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85)。"
+        },
+        {
+          "version": "3.0.30",
+          "buildVersion": "3.0.30",
+          "date": "2026-09-06T08:22:28Z",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.0.30/Breeze-iOS-v3.0.30.ipa",
+          "size": 25322321,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## 📝 更新日志\n## [v3.0.30]\n\n### 功能更新\n\n- MacOS与Linux添加托盘图标 by [cookieidea](https://github.com/cookieidea)\n- 漫画详情页新增漫画预览功能（需漫画源支持，如ehentai，禁漫天堂）\n- 追更添加已更新未读功能\n\n### 修复\n\n- 修复部分漫画无法正常下载的问题\n- 修复部分漫画无法正常获取章节信息的问题\n- 修复MacOS下桌面位置与窗口大小记录异常的问题\n\n### 优化\n\n- 优化漫画阅读页的性能\n- 优化发现页样式\n- 优化发现页插件封面获取逻辑\n- 优化追更页样式\n- 优化下载重试逻辑\n- 优化下载任务进度文本显示\n- 优化更新日志加载方式\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n| **Windows** | [windows-installer-v3.0.30.exe](https://github.com/deretame/Breeze/releases/download/v3.0.30/windows-installer-v3.0.30.exe) |\n| **macOS** | [Breeze-macOS-v3.0.30.dmg](https://github.com/deretame/Breeze/releases/download/v3.0.30/Breeze-macOS-v3.0.30.dmg) |\n| **Android** | [app-arm64-v8a-release-v3.0.30.apk](https://github.com/deretame/Breeze/releases/download/v3.0.30/app-arm64-v8a-release-v3.0.30.apk) |\n| **iOS** | [Breeze-iOS-v3.0.30.ipa](https://github.com/deretame/Breeze/releases/download/v3.0.30/Breeze-iOS-v3.0.30.ipa) |\n| **Linux** | [breeze-v3.0.30.flatpak](https://github.com/deretame/Breeze/releases/download/v3.0.30/breeze-v3.0.30.flatpak) |\n\n> 💡 **不知道该下载哪个文件？**\n> 请查看 [详细安装指南](https://github.com/deretame/Breeze#-%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85)。"
+        },
+        {
+          "version": "3.0.29",
+          "buildVersion": "3.0.29",
+          "date": "2026-09-06T05:01:45Z",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.0.29/Breeze-iOS-v3.0.29.ipa",
+          "size": 25322370,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## 📝 更新日志\n## [v3.0.29]\n\n### 功能更新\n\n- MacOS与Linux添加托盘图标 by [cookieidea](https://github.com/cookieidea)\n- 漫画详情页新增漫画预览功能\n- 追更添加已更新未读功能\n\n### 修复\n\n- 修复部分漫画无法正常获取章节信息的问题\n- 修复MacOS下桌面位置与窗口大小记录异常的问题\n\n### 优化\n\n- 优化漫画阅读页的性能\n- 优化发现页样式\n- 优化发现页插件封面获取逻辑\n- 优化追更页样式\n- 优化下载重试逻辑\n- 优化下载任务进度文本显示\n- 优化更新日志加载方式\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n| **Windows** | [windows-installer-v3.0.29.exe](https://github.com/deretame/Breeze/releases/download/v3.0.29/windows-installer-v3.0.29.exe) |\n| **macOS** | [Breeze-macOS-v3.0.29.dmg](https://github.com/deretame/Breeze/releases/download/v3.0.29/Breeze-macOS-v3.0.29.dmg) |\n| **Android** | [app-arm64-v8a-release-v3.0.29.apk](https://github.com/deretame/Breeze/releases/download/v3.0.29/app-arm64-v8a-release-v3.0.29.apk) |\n| **iOS** | [Breeze-iOS-v3.0.29.ipa](https://github.com/deretame/Breeze/releases/download/v3.0.29/Breeze-iOS-v3.0.29.ipa) |\n| **Linux** | [breeze-v3.0.29.flatpak](https://github.com/deretame/Breeze/releases/download/v3.0.29/breeze-v3.0.29.flatpak) |\n\n> 💡 **不知道该下载哪个文件？**\n> 请查看 [详细安装指南](https://github.com/deretame/Breeze#-%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85)。"
+        },
+        {
+          "version": "3.0.28",
+          "buildVersion": "3.0.28",
+          "date": "2026-08-23T11:13:12Z",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.0.28/Breeze-iOS-v3.0.28.ipa",
+          "size": 25251002,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## 📝 更新日志\n## [v3.0.28]\n\n### 功能更新\n\n- 添加调整插件顺序的功能\n\n### 修复\n\n- 修复部分下载漫画无法正常获取占用空间大小的问题\n- 修复部分漫画无法正常导出或导出缓慢的问题\n- 修复部分情况下请求无法正常读取的问题\n\n### 优化\n\n- 优化搜索界面视觉效果，修复图片闪烁的问题\n- 优化漫画收藏逻辑，插件添加更多可选项\n- 优化漫画下载逻辑\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n| **Windows** | [windows-installer-v3.0.28.exe](https://github.com/deretame/Breeze/releases/download/v3.0.28/windows-installer-v3.0.28.exe) |\n| **macOS** | [Breeze-macOS-v3.0.28.dmg](https://github.com/deretame/Breeze/releases/download/v3.0.28/Breeze-macOS-v3.0.28.dmg) |\n| **Android** | [app-arm64-v8a-release-v3.0.28.apk](https://github.com/deretame/Breeze/releases/download/v3.0.28/app-arm64-v8a-release-v3.0.28.apk) |\n| **iOS** | [Breeze-iOS-v3.0.28.ipa](https://github.com/deretame/Breeze/releases/download/v3.0.28/Breeze-iOS-v3.0.28.ipa) |\n| **Linux** | [breeze-v3.0.28.flatpak](https://github.com/deretame/Breeze/releases/download/v3.0.28/breeze-v3.0.28.flatpak) |\n\n> 💡 **不知道该下载哪个文件？**\n> 请查看 [详细安装指南](https://github.com/deretame/Breeze#-%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85)。"
+        },
+        {
+          "version": "3.0.27",
+          "buildVersion": "3.0.27",
+          "date": "2026-08-16T09:28:14Z",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.0.27/Breeze-iOS-v3.0.27.ipa",
+          "size": 24994618,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## 📝 更新日志\n## [v3.0.27]\n\n### 功能更新\n\n- 安卓添加可以直接返回至桌面的功能开关\n- 添加设置预加载图片数量的功能\n- 添加预加载章节和设置预加载数量的功能\n- 添加条漫点击滚动功能\n- 添加自动阅读模式下可关闭暂停键的功能\n\n### ui 调整\n\n- 迁移翻页模式至手势界面\n- 漫画详情页章节仅保留序号，并跟随章节倒序排列\n- 优化文件夹操作功能ui效果，添加滑动提示\n\n### 修复\n\n- 修复部分图片无法下载的问题\n\n### 优化\n\n- 优化图片下载速度\n- 优化性能\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n| **Windows** | [windows-installer-v3.0.27.exe](https://github.com/deretame/Breeze/releases/download/v3.0.27/windows-installer-v3.0.27.exe) |\n| **macOS** | [Breeze-macOS-v3.0.27.dmg](https://github.com/deretame/Breeze/releases/download/v3.0.27/Breeze-macOS-v3.0.27.dmg) |\n| **Android** | [app-arm64-v8a-release-v3.0.27.apk](https://github.com/deretame/Breeze/releases/download/v3.0.27/app-arm64-v8a-release-v3.0.27.apk) |\n| **iOS** | [Breeze-iOS-v3.0.27.ipa](https://github.com/deretame/Breeze/releases/download/v3.0.27/Breeze-iOS-v3.0.27.ipa) |\n| **Linux** | [breeze-v3.0.27.flatpak](https://github.com/deretame/Breeze/releases/download/v3.0.27/breeze-v3.0.27.flatpak) |\n\n> 💡 **不知道该下载哪个文件？**\n> 请查看 [详细安装指南](https://github.com/deretame/Breeze#-%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85)。"
+        },
+        {
+          "version": "3.0.25",
+          "buildVersion": "3.0.25",
+          "date": "2026-08-02T11:32:05Z",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.0.25/Breeze-iOS-v3.0.25.ipa",
+          "size": 25061054,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## 📝 更新日志\n## [v3.0.25]\n\n### 功能更新\n\n- 添加超分模型手动下载导入功能\n- 添加左手优化模式\n- 添加漫画阅读页点击封面自动开始阅读功能\n- 添加http代理支持\n- 添加同步手动触发下载和上传的功能\n\n### ui调整\n\n- 同步功能入口迁移至更多页\n\n### 修复\n\n- 修复部分图片因超分导致无法正常显示的问题\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n| **Windows** | [windows-installer-v3.0.25.exe](https://github.com/deretame/Breeze/releases/download/v3.0.25/windows-installer-v3.0.25.exe) |\n| **macOS** | [Breeze-macOS-v3.0.25.dmg](https://github.com/deretame/Breeze/releases/download/v3.0.25/Breeze-macOS-v3.0.25.dmg) |\n| **Android** | [app-arm64-v8a-release-v3.0.25.apk](https://github.com/deretame/Breeze/releases/download/v3.0.25/app-arm64-v8a-release-v3.0.25.apk) |\n| **iOS** | [Breeze-iOS-v3.0.25.ipa](https://github.com/deretame/Breeze/releases/download/v3.0.25/Breeze-iOS-v3.0.25.ipa) |\n| **Linux** | [breeze-v3.0.25.flatpak](https://github.com/deretame/Breeze/releases/download/v3.0.25/breeze-v3.0.25.flatpak) |\n\n> 💡 **不知道该下载哪个文件？**\n> 请查看 [详细安装指南](https://github.com/deretame/Breeze#-%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85)。"
+        },
+        {
+          "version": "3.0.24",
+          "buildVersion": "3.0.24",
+          "date": "2026-07-26T13:33:40Z",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.0.24/Breeze-iOS-v3.0.24.ipa",
+          "size": 24690370,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## 📝 更新日志\n## [v3.0.24]\n\n### 功能更新\n\n- 添加书架页选择默认tab功能\n- 添加记忆书架页时间排序开关 \n\n### 修复\n\n- 修复超分模型无法正常下载的问题\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n| **Windows** | [windows-installer-v3.0.24.exe](https://github.com/deretame/Breeze/releases/download/v3.0.24/windows-installer-v3.0.24.exe) |\n| **macOS** | [Breeze-macOS-v3.0.24.dmg](https://github.com/deretame/Breeze/releases/download/v3.0.24/Breeze-macOS-v3.0.24.dmg) |\n| **Android** | [app-arm64-v8a-release-v3.0.24.apk](https://github.com/deretame/Breeze/releases/download/v3.0.24/app-arm64-v8a-release-v3.0.24.apk) |\n| **iOS** | [Breeze-iOS-v3.0.24.ipa](https://github.com/deretame/Breeze/releases/download/v3.0.24/Breeze-iOS-v3.0.24.ipa) |\n| **Linux** | [breeze-v3.0.24.flatpak](https://github.com/deretame/Breeze/releases/download/v3.0.24/breeze-v3.0.24.flatpak) |\n\n> 💡 **不知道该下载哪个文件？**\n> 请查看 [详细安装指南](https://github.com/deretame/Breeze#-%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85)。"
+        },
+        {
+          "version": "3.0.23",
+          "buildVersion": "3.0.23",
+          "date": "2026-07-19T15:16:28Z",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.0.23/Breeze-iOS-v3.0.23.ipa",
+          "size": 24685281,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## 📝 更新日志\n## [v3.0.23]\n\n### 功能更新\n\n- 漫画阅读页添加双页模式下在章节首页插入空白占位组件的功能\n- 添加漫画详情页云端本地收藏按钮位置交换的功能\n- 添加收藏自动追更的开关\n- 添加安卓增强保活开关（会增加耗电，谨慎开启）\n- 添加插件手动检测更新，手动更新的功能\n- 添加不在插件列表内的插件自动更新的功能\n- 添加漫画自动阅读平滑滚动的功能\n- 添加删除超分模型的功能\n\n### 优化\n\n- 优化安卓导出数据的体验\n- 优化ui\n\n### 修复\n\n- 修复部分情况下，windows窗口操作无响应的问题\n- 修复章节倒序无响应的问题\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n| **Windows** | [windows-installer-v3.0.23.exe](https://github.com/deretame/Breeze/releases/download/v3.0.23/windows-installer-v3.0.23.exe) |\n| **macOS** | [Breeze-macOS-v3.0.23.dmg](https://github.com/deretame/Breeze/releases/download/v3.0.23/Breeze-macOS-v3.0.23.dmg) |\n| **Android** | [app-arm64-v8a-release-v3.0.23.apk](https://github.com/deretame/Breeze/releases/download/v3.0.23/app-arm64-v8a-release-v3.0.23.apk) |\n| **iOS** | [Breeze-iOS-v3.0.23.ipa](https://github.com/deretame/Breeze/releases/download/v3.0.23/Breeze-iOS-v3.0.23.ipa) |\n| **Linux** | [breeze-v3.0.23.flatpak](https://github.com/deretame/Breeze/releases/download/v3.0.23/breeze-v3.0.23.flatpak) |\n\n> 💡 **不知道该下载哪个文件？**\n> 请查看 [详细安装指南](https://github.com/deretame/Breeze#-%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85)。"
+        },
+        {
+          "version": "3.0.22",
+          "buildVersion": "3.0.22",
+          "date": "2026-07-19T13:14:38Z",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.0.22/Breeze-iOS-v3.0.22.ipa",
+          "size": 24685393,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## 📝 更新日志\n## [v3.0.22]\n\n### 功能更新\n\n- 漫画阅读页添加双页模式下在章节首页插入空白占位组件的功能\n- 添加漫画详情页云端本地收藏按钮位置交换的功能\n- 添加收藏自动追更的开关\n- 添加安卓增强保活开关（会增加耗电，谨慎开启）\n- 添加插件手动检测更新，手动更新的功能\n- 添加不在插件列表内的插件自动更新的功能\n- 添加漫画自动阅读平滑滚动的功能\n- 添加删除超分模型的功能\n\n### 优化\n\n- 优化安卓导出数据的体验\n- 优化ui\n\n### 修复\n\n- 修复部分情况下，windows窗口操作无响应的问题\n- 修复章节倒序无响应的问题\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n| **Windows** | [windows-installer-v3.0.22.exe](https://github.com/deretame/Breeze/releases/download/v3.0.22/windows-installer-v3.0.22.exe) |\n| **macOS** | [Breeze-macOS-v3.0.22.dmg](https://github.com/deretame/Breeze/releases/download/v3.0.22/Breeze-macOS-v3.0.22.dmg) |\n| **Android** | [app-arm64-v8a-release-v3.0.22.apk](https://github.com/deretame/Breeze/releases/download/v3.0.22/app-arm64-v8a-release-v3.0.22.apk) |\n| **iOS** | [Breeze-iOS-v3.0.22.ipa](https://github.com/deretame/Breeze/releases/download/v3.0.22/Breeze-iOS-v3.0.22.ipa) |\n| **Linux** | [breeze-v3.0.22.flatpak](https://github.com/deretame/Breeze/releases/download/v3.0.22/breeze-v3.0.22.flatpak) |\n\n> 💡 **不知道该下载哪个文件？**\n> 请查看 [详细安装指南](https://github.com/deretame/Breeze#-%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85)。"
+        },
+        {
+          "version": "3.0.21",
+          "buildVersion": "3.0.21",
+          "date": "2026-07-12T10:36:22Z",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.0.21/Breeze-iOS-v3.0.21.ipa",
+          "size": 23687347,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## 📝 更新日志\n## [v3.0.21]\n\n### 功能更新\n\n- 添加下载漫画导出后再次导入的功能（注：从此版本开始导出的漫画才可导入）\n- 添加追更功能\n\n### 优化\n\n- 优化阅读历史历史显示\n- 优化部分ui显示效果\n- 优化导入导出逻辑\n- 优化插件初始化逻辑，降低初始化等待时间\n\n### 修复\n\n- 修复windows下如果在最小化时关闭软件，下次开启软件时，无法正常显示的问题\n- 修复部分情况下插件名称显示错误的问题\n- 修复部分漫画因名称过长导致无法导出的问题\n\n### 杂项\n\n- 添加i18n支持\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n| **Windows** | [windows-installer-v3.0.21.exe](https://github.com/deretame/Breeze/releases/download/v3.0.21/windows-installer-v3.0.21.exe) |\n| **macOS** | [Breeze-macOS-v3.0.21.dmg](https://github.com/deretame/Breeze/releases/download/v3.0.21/Breeze-macOS-v3.0.21.dmg) |\n| **Android** | [app-arm64-v8a-release-v3.0.21.apk](https://github.com/deretame/Breeze/releases/download/v3.0.21/app-arm64-v8a-release-v3.0.21.apk) |\n| **iOS** | [Breeze-iOS-v3.0.21.ipa](https://github.com/deretame/Breeze/releases/download/v3.0.21/Breeze-iOS-v3.0.21.ipa) |\n| **Linux** | [breeze-v3.0.21.flatpak](https://github.com/deretame/Breeze/releases/download/v3.0.21/breeze-v3.0.21.flatpak) |\n\n> 💡 **不知道该下载哪个文件？**\n> 请查看 [详细安装指南](https://github.com/deretame/Breeze#-%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85)。"
+        },
+        {
+          "version": "3.0.20",
+          "buildVersion": "3.0.20",
+          "date": "2026-07-05T18:02:20Z",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.0.20/Breeze-iOS-v3.0.20.ipa",
+          "size": 23613530,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## 📝 更新日志\n## [v3.0.20]\n\n### 功能更新\n\n- 添加app数据导出导入功能\n\n### 优化\n\n- 优化书架搜索逻辑\n- 优化书架文件夹操作逻辑\n\n### 修复\n\n- 修复书架右上角筛选不生效的问题\n- 修复部分情况下webdav证书验证失败的问题\n\n### 杂项\n\n- 书架筛选处文件夹功能在一段时间后会删除，请尽快迁移\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n| **Windows** | [windows-installer-v3.0.20.exe](https://github.com/deretame/Breeze/releases/download/v3.0.20/windows-installer-v3.0.20.exe) |\n| **macOS** | [Breeze-macOS-v3.0.20.dmg](https://github.com/deretame/Breeze/releases/download/v3.0.20/Breeze-macOS-v3.0.20.dmg) |\n| **Android** | [app-arm64-v8a-release-v3.0.20.apk](https://github.com/deretame/Breeze/releases/download/v3.0.20/app-arm64-v8a-release-v3.0.20.apk) |\n| **iOS** | [Breeze-iOS-v3.0.20.ipa](https://github.com/deretame/Breeze/releases/download/v3.0.20/Breeze-iOS-v3.0.20.ipa) |\n| **Linux** | [breeze-v3.0.20.flatpak](https://github.com/deretame/Breeze/releases/download/v3.0.20/breeze-v3.0.20.flatpak) |\n\n> 💡 **不知道该下载哪个文件？**\n> 请查看 [详细安装指南](https://github.com/deretame/Breeze#-%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85)。"
+        },
+        {
+          "version": "3.0.19",
+          "buildVersion": "3.0.19",
+          "date": "2026-06-29T02:00:19Z",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.0.19/Breeze-iOS-v3.0.19.ipa",
+          "size": 23296013,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## 📝 更新日志\n## [v3.0.19]\n\n### 功能更新\n\n- 书架收藏与下载添加类资源管理模式文件夹逻辑\n- 新增全局简繁转换开关(issue #128) by [@Enigma-Soul](https://github.com/deretame/Breeze/pull/143)\n\n### 优化\n\n- 修复部分情况下章节列表高亮不正确的问题 by [@Enigma-Soul](https://github.com/deretame/Breeze/pull/135)\n- 优化插件性能\n- 优化部分ui显示效果及部分文本描述\n\n### bug 修复\n\n- 修复Windows安装器在部分设备上无法正常安装的问题\n\n### 杂项\n\n- 部分设置不再跟随同步\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n| **Windows** | [windows-installer-v3.0.19.exe](https://github.com/deretame/Breeze/releases/download/v3.0.19/windows-installer-v3.0.19.exe) |\n| **macOS** | [Breeze-macOS-v3.0.19.dmg](https://github.com/deretame/Breeze/releases/download/v3.0.19/Breeze-macOS-v3.0.19.dmg) |\n| **Android** | [app-arm64-v8a-release-v3.0.19.apk](https://github.com/deretame/Breeze/releases/download/v3.0.19/app-arm64-v8a-release-v3.0.19.apk) |\n| **iOS** | [Breeze-iOS-v3.0.19.ipa](https://github.com/deretame/Breeze/releases/download/v3.0.19/Breeze-iOS-v3.0.19.ipa) |\n| **Linux** | [breeze-v3.0.19.flatpak](https://github.com/deretame/Breeze/releases/download/v3.0.19/breeze-v3.0.19.flatpak) |\n\n> 💡 **不知道该下载哪个文件？**\n> 请查看 [详细安装指南](https://github.com/deretame/Breeze#-%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85)。"
+        },
+        {
+          "version": "3.0.18",
+          "buildVersion": "3.0.18",
+          "date": "2026-06-21T15:28:44Z",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.0.18/Breeze-iOS-v3.0.18.ipa",
+          "size": 23643829,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## 📝 更新日志\n## [v3.0.18]\n\n### 功能更新\n\n- 添加图片自动超分功能（实验性，可能不稳定）\n\n### 优化\n\n- 阅读界面章节选择对话框定位到当前章节并高亮的功能 by @Enigma-Soul in https://github.com/deretame/Breeze/pull/135\n\n#### New Contributors\n\n- @Enigma-Soul made their first contribution in https://github.com/deretame/Breeze/pull/135\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n| **Windows** | [windows-installer-v3.0.18.exe](https://github.com/deretame/Breeze/releases/download/v3.0.18/windows-installer-v3.0.18.exe) |\n| **macOS** | [Breeze-macOS-v3.0.18.dmg](https://github.com/deretame/Breeze/releases/download/v3.0.18/Breeze-macOS-v3.0.18.dmg) |\n| **Android** | [app-arm64-v8a-release-v3.0.18.apk](https://github.com/deretame/Breeze/releases/download/v3.0.18/app-arm64-v8a-release-v3.0.18.apk) |\n| **iOS** | [Breeze-iOS-v3.0.18.ipa](https://github.com/deretame/Breeze/releases/download/v3.0.18/Breeze-iOS-v3.0.18.ipa) |\n| **Linux** | [breeze-v3.0.18.flatpak](https://github.com/deretame/Breeze/releases/download/v3.0.18/breeze-v3.0.18.flatpak) |\n\n> 💡 **不知道该下载哪个文件？**\n> 请查看 [详细安装指南](https://github.com/deretame/Breeze#-%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85)。"
+        },
+        {
+          "version": "3.0.17",
+          "buildVersion": "3.0.17",
+          "date": "2026-06-16T15:27:52Z",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.0.17/Breeze-iOS-v3.0.17.ipa",
+          "size": 23364475,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## 📝 更新日志\n## [v3.0.17]\n\n### bug修复\n\n- 修复下载漫画封面可能无法加载的问题\n- 修复部分漫画下载后无法离线观看的问题（部分漫画可能需要重新下载）\n- 修复部分情况下无法正常写入观看历史的问题\n\n### 优化\n\n- 优化安卓端后台下载体验，降低因被系统冻结导致无法正常下载的概率\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n| **Windows** | [windows-installer-v3.0.17.exe](https://github.com/deretame/Breeze/releases/download/v3.0.17/windows-installer-v3.0.17.exe) |\n| **macOS** | [Breeze-macOS-v3.0.17.dmg](https://github.com/deretame/Breeze/releases/download/v3.0.17/Breeze-macOS-v3.0.17.dmg) |\n| **Android** | [app-arm64-v8a-release-v3.0.17.apk](https://github.com/deretame/Breeze/releases/download/v3.0.17/app-arm64-v8a-release-v3.0.17.apk) |\n| **iOS** | [Breeze-iOS-v3.0.17.ipa](https://github.com/deretame/Breeze/releases/download/v3.0.17/Breeze-iOS-v3.0.17.ipa) |\n| **Linux** | [breeze-v3.0.17.flatpak](https://github.com/deretame/Breeze/releases/download/v3.0.17/breeze-v3.0.17.flatpak) |\n\n> 💡 **不知道该下载哪个文件？**\n> 请查看 [详细安装指南](https://github.com/deretame/Breeze#-%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85)。"
+        },
+        {
+          "version": "3.0.16",
+          "buildVersion": "3.0.16",
+          "date": "2026-06-15T03:52:52Z",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.0.16/Breeze-iOS-v3.0.16.ipa",
+          "size": 23362073,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## 📝 更新日志\n## [v3.0.16]\n\n### 功能更新\n\n- 桌面端添加记忆隐藏/关闭功能\n- 桌面端添加记忆最大化功能\n\n### bug修复\n\n- 修复禁漫部分情况下不会反混淆的问题\n- 修复导出时图片缺失导致导出不全的问题\n- 优化存储路径，避免部分漫画名存在非法路径导致无法正常观看的问题\n- 修复因屏蔽关键词过长导致无法删除的问题\n\n### 优化\n\n- 优化导出逻辑，优化导出后的图片后缀名\n- 优化阅读页性能\n- 优化获取最新版数据以及获取插件列表的性能\n\n### 杂项\n\n- 优化桌面端关闭逻辑，修复部分近期数据可能丢失的问题\n- 优化桌面端打开逻辑，避免出现多个独立实例\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n| **Windows** | [windows-installer-v3.0.16.exe](https://github.com/deretame/Breeze/releases/download/v3.0.16/windows-installer-v3.0.16.exe) |\n| **macOS** | [Breeze-macOS-v3.0.16.dmg](https://github.com/deretame/Breeze/releases/download/v3.0.16/Breeze-macOS-v3.0.16.dmg) |\n| **Android** | [app-arm64-v8a-release-v3.0.16.apk](https://github.com/deretame/Breeze/releases/download/v3.0.16/app-arm64-v8a-release-v3.0.16.apk) |\n| **iOS** | [Breeze-iOS-v3.0.16.ipa](https://github.com/deretame/Breeze/releases/download/v3.0.16/Breeze-iOS-v3.0.16.ipa) |\n| **Linux** | [breeze-v3.0.16.flatpak](https://github.com/deretame/Breeze/releases/download/v3.0.16/breeze-v3.0.16.flatpak) |\n\n> 💡 **不知道该下载哪个文件？**\n> 请查看 [详细安装指南](https://github.com/deretame/Breeze#-%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85)。"
+        },
+        {
+          "version": "3.0.15",
+          "buildVersion": "3.0.15",
+          "date": "2026-06-03T08:17:11Z",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.0.15/Breeze-iOS-v3.0.15.ipa",
+          "size": 23340948,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## 📝 更新日志\n## [v3.0.15]\n\n##### v2更新至v3前请先备份好数据以避免数据丢失，更新后可在设置中打开回退开关添加首页和排行版界面\n\n### bug修复\n\n- 修复部分webdav提供商无法正常同步的问题\n\n### 优化\n\n- 优化部分通知显示逻辑\n\n### 杂项\n\n- 旧首页搜索功能同步发布页逻辑\n- 桌面，平板端导航栏添加搜索按钮\n- 优化漫画详情页漫画推荐处理逻辑\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n| **Windows** | [windows-installer-v3.0.15.exe](https://github.com/deretame/Breeze/releases/download/v3.0.15/windows-installer-v3.0.15.exe) |\n| **macOS** | [Breeze-macOS-v3.0.15.dmg](https://github.com/deretame/Breeze/releases/download/v3.0.15/Breeze-macOS-v3.0.15.dmg) |\n| **Android** | [app-arm64-v8a-release-v3.0.15.apk](https://github.com/deretame/Breeze/releases/download/v3.0.15/app-arm64-v8a-release-v3.0.15.apk) |\n| **iOS** | [Breeze-iOS-v3.0.15.ipa](https://github.com/deretame/Breeze/releases/download/v3.0.15/Breeze-iOS-v3.0.15.ipa) |\n| **Linux** | [breeze-v3.0.15.flatpak](https://github.com/deretame/Breeze/releases/download/v3.0.15/breeze-v3.0.15.flatpak) |\n\n> 💡 **不知道该下载哪个文件？**\n> 请查看 [详细安装指南](https://github.com/deretame/Breeze#-%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85)。"
+        },
+        {
+          "version": "3.0.14",
+          "buildVersion": "3.0.14",
+          "date": "2026-05-31T14:29:14Z",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.0.14/Breeze-iOS-v3.0.14.ipa",
+          "size": 23030858,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## 📝 更新日志\n## [v3.0.14]\n\n##### v2更新至v3前请先备份好数据以避免数据丢失，更新后可在设置中打开回退开关添加首页和排行版界面\n\n### 功能更新\n\n- s3添加 path style 开关\n- 桌面端添加隐藏软件功能\n- 添加缓存管理功能\n\n### bug修复\n\n- 修复部分情况下无法同步收藏的问题\n- 修复在不开启设置同步，仅开启插件同步的情况下，无法同步插件的问题\n- 修复书架搜索功能不全的问题\n\n### 杂项\n\n- 插件列表信息获取添加github加速功能\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n| **Windows** | [windows-installer-v3.0.14.exe](https://github.com/deretame/Breeze/releases/download/v3.0.14/windows-installer-v3.0.14.exe) |\n| **macOS** | [Breeze-macOS-v3.0.14.dmg](https://github.com/deretame/Breeze/releases/download/v3.0.14/Breeze-macOS-v3.0.14.dmg) |\n| **Android** | [app-arm64-v8a-release-v3.0.14.apk](https://github.com/deretame/Breeze/releases/download/v3.0.14/app-arm64-v8a-release-v3.0.14.apk) |\n| **iOS** | [Breeze-iOS-v3.0.14.ipa](https://github.com/deretame/Breeze/releases/download/v3.0.14/Breeze-iOS-v3.0.14.ipa) |\n| **Linux** | [breeze-v3.0.14.flatpak](https://github.com/deretame/Breeze/releases/download/v3.0.14/breeze-v3.0.14.flatpak) |\n\n> 💡 **不知道该下载哪个文件？**\n> 请查看 [详细安装指南](https://github.com/deretame/Breeze#-%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85)。"
+        },
+        {
+          "version": "3.0.13",
+          "buildVersion": "3.0.13",
+          "date": "2026-05-23T14:36:03Z",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.0.13/Breeze-iOS-v3.0.13.ipa",
+          "size": 26967040,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## 📝 更新日志\n## [v3.0.13]\n\n##### v2更新至v3前请先备份好数据以避免数据丢失，更新后可在设置中打开回退开关添加首页和排行版界面\n\n### 功能更新\n\n- 书架-下载添加文件夹管理功能\n- 添加app手势解锁功能\n\n### bug修复\n\n- 修复长时间运行后部分插件无响应的问题\n- 修复插件用户信息无法正常显示的问题\n- 修复搜索屏蔽关键词不生效的问题\n\n### 杂项\n\n- 优化windows安装器的使用体验\n- 优化桌面端关闭偶发错误\n- 优化插件下载体验，添加jsdelivr加速\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n| **Windows** | [windows-installer-v3.0.13.exe](https://github.com/deretame/Breeze/releases/download/v3.0.13/windows-installer-v3.0.13.exe) |\n| **macOS** | [Breeze-macOS-v3.0.13.dmg](https://github.com/deretame/Breeze/releases/download/v3.0.13/Breeze-macOS-v3.0.13.dmg) |\n| **Android** | [app-arm64-v8a-release-v3.0.13.apk](https://github.com/deretame/Breeze/releases/download/v3.0.13/app-arm64-v8a-release-v3.0.13.apk) |\n| **iOS** | [Breeze-iOS-v3.0.13.ipa](https://github.com/deretame/Breeze/releases/download/v3.0.13/Breeze-iOS-v3.0.13.ipa) |\n| **Linux** | [breeze-v3.0.13.flatpak](https://github.com/deretame/Breeze/releases/download/v3.0.13/breeze-v3.0.13.flatpak) |\n\n> 💡 **不知道该下载哪个文件？**\n> 请查看 [详细安装指南](https://github.com/deretame/Breeze#-%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85)。"
+        },
+        {
+          "version": "3.0.12",
+          "buildVersion": "3.0.12",
+          "date": "2026-05-19T06:48:33Z",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.0.12/Breeze-iOS-v3.0.12.ipa",
+          "size": 26896224,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## 📝 更新日志\n## [v3.0.12]\n\n##### v2更新至v3前请先备份好数据以避免数据丢失，更新后可在设置中打开回退开关添加首页和排行版界面\n\n### 功能更新\n\n- 添加自定义导出目录功能（IOS不支持）\n\n### bug修复\n\n- 修复部分插件无法正常工作的问题\n- 优化旧版首页加载逻辑，减少出错概率，优化报错信息\n\n### 优化\n\n- 优化书架长按菜单显示效果，避免部分设备无法正常显示\n- 优化阅读页从右往左的双页模式拼接逻辑，优化鼠标滚轮翻页体验\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n| **Windows** | [windows-installer-v3.0.12.exe](https://github.com/deretame/Breeze/releases/download/v3.0.12/windows-installer-v3.0.12.exe) |\n| **macOS** | [Breeze-macOS-v3.0.12.dmg](https://github.com/deretame/Breeze/releases/download/v3.0.12/Breeze-macOS-v3.0.12.dmg) |\n| **Android** | [app-arm64-v8a-release-v3.0.12.apk](https://github.com/deretame/Breeze/releases/download/v3.0.12/app-arm64-v8a-release-v3.0.12.apk) |\n| **iOS** | [Breeze-iOS-v3.0.12.ipa](https://github.com/deretame/Breeze/releases/download/v3.0.12/Breeze-iOS-v3.0.12.ipa) |\n| **Linux** | [breeze-v3.0.12.flatpak](https://github.com/deretame/Breeze/releases/download/v3.0.12/breeze-v3.0.12.flatpak) |\n\n> 💡 **不知道该下载哪个文件？**\n> 请查看 [详细安装指南](https://github.com/deretame/Breeze#-%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85)。"
+        }
+      ]
+    }
+  ]
+}
