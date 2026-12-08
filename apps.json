@@ -475,6 +475,22 @@
       "iconURL": "https://raw.githubusercontent.com/zxsos/HGhubX/main/src-tauri/icons/icon.png",
       "versions": [
         {
+          "version": "3.6.5",
+          "buildVersion": "3.6.5",
+          "date": "2026-12-08T10:25:59Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.6.5/HGhubX_3.6.5_ios.ipa",
+          "size": 7031722,
+          "localizedDescription": "HGhubX 3.6.5 iOS 正式版。上游 IPA 未签名，安装前需自行签名。"
+        },
+        {
+          "version": "3.6.4",
+          "buildVersion": "3.6.4",
+          "date": "2026-12-08T04:00:33Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.6.4/HGhubX_3.6.4_ios.ipa",
+          "size": 6889641,
+          "localizedDescription": "HGhubX 3.6.4 iOS 正式版。上游 IPA 未签名，安装前需自行签名。"
+        },
+        {
           "version": "3.6.3",
           "buildVersion": "3.6.3",
           "date": "2026-12-07T19:47:17Z",
