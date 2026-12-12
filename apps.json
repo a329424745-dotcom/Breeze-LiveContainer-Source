@@ -511,6 +511,14 @@
       "iconURL": "https://raw.githubusercontent.com/zxsos/HGhubX/main/src-tauri/icons/icon.png",
       "versions": [
         {
+          "version": "3.8.2",
+          "buildVersion": "3.8.2",
+          "date": "2026-12-11T17:11:25Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.8.2/HGhubX_3.8.2_ios.ipa",
+          "size": 8061957,
+          "localizedDescription": "HGhubX 3.8.2 iOS 正式版。上游 IPA 未签名，安装前需自行签名。"
+        },
+        {
           "version": "3.8.1",
           "buildVersion": "3.8.1",
           "date": "2026-12-11T09:05:19Z",
