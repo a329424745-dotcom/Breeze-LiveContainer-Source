@@ -12,6 +12,15 @@
       "iconURL": "https://raw.githubusercontent.com/breeze-project-org/Breeze/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "versions": [
         {
+          "version": "3.1.4",
+          "buildVersion": "3.1.4",
+          "date": "2026-12-14T03:13:46Z",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/Breeze-iOS-v3.1.4.ipa",
+          "size": 29177806,
+          "minOSVersion": "15.0",
+          "localizedDescription": "## 📝 更新日志\n## [v3.1.4]\n\n### 功能更新\n\n- 新增「搜索订阅」功能：可在搜索结果页右下角菜单中点击「订阅此搜索」，并在追更页的「搜索订阅」标签页中统一管理与检测更新，支持更新通知与云同步；也可在外观设置中通过「显示搜索订阅」开关随时隐藏或开启\n- 追更、搜索订阅、下载任务与搜索书签页新增列表内搜索功能，方便快速查找条目 by [wCSnDb](https://github.com/wCSnDb)\n- 下载任务页新增已完成记录保留、按漫画分组查看、排序与清理功能，并可在内容与网络设置中通过「保留下载历史」开关控制是否在下载完成后自动清理记录 by [wCSnDb](https://github.com/wCSnDb)\n- 阅读设置新增「图片解码模式」，提供「智能高清」「屏幕像素」「原图分辨率」三种选择；默认的「智能高清」会在放大图片时自动切换为原图分辨率，兼顾清晰度与内存占用\n- 阅读设置新增「条漫滑动」限速选项，支持开启「限制条漫滑动速度」并调节滑动惯性强度（仅本机生效）\n- 外观设置新增「使用旧版底部导航栏」开关，开启后可恢复原有的贴底导航栏样式\n- 漫画编辑（本地与已下载漫画）支持从系统相册选取图片、删除章节以及弹窗编辑标题 by [wCSnDb](https://github.com/wCSnDb)\n- 鸿蒙端新增后台持续下载支持（支持在实况窗显示下载进度），并适配平板设备\n- 安卓端首次开始下载时新增电池优化设置引导，减少后台下载被系统中断的概率；同时新增适配系统主题图标的桌面图标 by [wCSnDb](https://github.com/wCSnDb)\n- iOS 端在应用行为设置中新增「iOS 后台保活（实验性）」开关，用于尽量维持后台下载不被系统挂起\n- 关于页面新增 Matrix 交流群组入口（与 Telegram 群组消息互通）\n\n### 修复\n\n- 修复进出漫画详情页时封面转场动画闪烁、遮挡、列表滚动后位置错位、多层连续跳转返回异常及 iOS 侧滑返回显示异常的问题 by [wCSnDb](https://github.com/wCSnDb)\n- 修复书架多选操作栏在移动端被悬浮底部导航栏遮挡的问题\n- 修复桌面端搜索框文字位置与字距显示异常的问题\n- 修复鼠标悬停与透明色过渡动画中界面短暂发灰的问题 by [wCSnDb](https://github.com/wCSnDb)\n\n### 优化\n\n- 切换条漫/翻页阅读模式及单双页时保持当前阅读进度，并优化条漫列模式定位与放大切换原图时的画面衔接\n- 优化漫画编辑流程，操作即时保存并改善选图体验\n- 为 Windows、macOS、Linux 桌面端列表与弹窗添加鼠标滚轮平滑滚动，并改善无极滚轮的滚动流畅度 by [wCSnDb](https://github.com/wCSnDb)\n- 优化追更页在大量记录下的加载流畅度，减少打开和刷新时的界面卡顿\n\n### ui调整\n\n- 移动端底部导航栏升级为悬浮胶囊样式，优化跨页切换动画与墨水屏适配，并为底栏与桌面端侧栏添加图标动效及按压反馈 by [wCSnDb](https://github.com/wCSnDb)\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n| **Windows** | [windows-installer-v3.1.4.exe](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/windows-installer-v3.1.4.exe) |\n| **macOS** | [Breeze-macOS-v3.1.4.dmg](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/Breeze-macOS-v3.1.4.dmg) |\n| **Android** | [app-arm64-v8a-release-v3.1.4.apk](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/app-arm64-v8a-release-v3.1.4.apk) |\n| **iOS** | [Breeze-iOS-v3.1.4.ipa](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/Breeze-iOS-v3.1.4.ipa) |\n| **Linux** | [breeze-v3.1.4.flatpak](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/breeze-v3.1.4.flatpak) |\n| **Linux (DEB)** | [breeze_3.1.4_amd64-v3.1.4.deb](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/breeze_3.1.4_amd64-v3.1.4.deb) |\n| **HarmonyOS** | [Breeze-ohos-arm64-v3.1.4.hap](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/Breeze-ohos-arm64-v3.1.4.hap) |\n\n> 💡 **不知道该下载哪个文件？**\n> 请查看 [详细安装指南](https://github.com/breeze-project-org/Breeze#-%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85)。"
+        },
+        {
           "version": "3.1.3",
           "buildVersion": "3.1.3",
           "date": "2026-12-06T05:42:29Z",
@@ -292,6 +301,24 @@
       "tintColor": "#3B82F6",
       "iconURL": "https://raw.githubusercontent.com/my-name-is-alan/iDuanJu/main/STV/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "versions": [
+        {
+          "version": "1.0.29",
+          "buildVersion": "30",
+          "date": "2026-12-14T04:52:58Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.29-release/STV-1.0.29b30-unsigned.ipa",
+          "size": 61634994,
+          "minOSVersion": "16.0",
+          "localizedDescription": "### 更新内容\n\n- **插件级代理策略声明与国内源直连（三端 + 红果插件 v2.0.22）**：\n  - `idj1` 插件规范新增可选字段 `permissions.proxy`（支持 `\"system\"` 默认跟随系统/手动代理，或 `\"direct\"` 强制直连绕过代理），同时作用于插件脚本 HTTP 请求、封面/图片加载及音视频播放流；单次 `host.http.request({ direct })` 仍可按请求覆盖。\n  - **iOS**：`PluginRuntime`、`PluginMedia`（`idjimg://` 封面/图片）、`LocalHLSProxy`、`EpisodePlaybackLoader` 与内置 `HongguoClient` 全面支持直连 `URLSession`（禁用 HTTP/HTTPS/SOCKS 代理）。\n  - **Android**：`PluginHost`、`PluginImageHttp` 与 `PluginImageFetcher` 支持 `Proxy.NO_PROXY` 直连客户端。\n  - **Desktop**：Rust `plugin_runtime` 与本地 `ProxyServer`（`ProxyTicket.direct`）在开启系统或手动代理时自动通过 `direct_client` 直连封面与播放流。\n  - **红果短剧插件 v2.0.22**：已声明 `permissions.proxy: \"direct\"`，开启系统/手动代理时不再误走代理。\n- **iOS 26 / 27 原生大液态玻璃双轨兼容（iOS）**：\n  - `iOS 26+`（含 iOS 27）首次启动默认启用「液态玻璃」主题，并在手机窄屏模式接入系统原生 `TabView` + `.tabBarMinimizeBehavior(.onScrollDown)` 大液态玻璃底栏，自动获得物理折射滑块与下滑收缩；音乐/听书迷你播放条通过 `.tabViewBottomAccessory` 原生融合到底栏，二级页面自动隐藏底栏。\n  - **iOS 16–25 低版本兼容**：自动保持自定义 `GlassTabBar` 懒加载容器与「曜石手绘」默认主题；切至「液态玻璃」时走升级版 `LiquidGlassFallback`（通透度与顶部镜面高光优化），卡片在液态玻璃模式下切换为平滑细描边。\n\n---\n- **iOS**：包内版本 1.0.29 build 30（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.29-android（versionCode 129）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：3a16a398a1d8d3cd99656bdc7a1cf1144a3c3f37\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/49210731695"
+        },
+        {
+          "version": "1.0.28",
+          "buildVersion": "29",
+          "date": "2026-12-13T15:56:56Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.28-release/STV-1.0.28b29-unsigned.ipa",
+          "size": 61604786,
+          "minOSVersion": "16.0",
+          "localizedDescription": "### 更新内容\n\n- **iPhone Duo 折叠屏原生 SDK 升级（iOS）**：\n  - iOS 发布构建环境由 `macos-15`（Xcode 26.3 / iOS 26.2 SDK）升级至 `xcode-27`（iOS 27.1+ SDK），并在发布校验中强制检查 `DTSDKName`，解决此前 Release IPA 在 iPhone Duo 内屏展开时以兼容黑边模式运行的问题，全面解锁原生 edge-to-edge 全屏展开布局。\n- **播放器内核锁定、4K 预判与故障切换升级（iOS，#135）**：\n  - 严格锁定模式：选择「系统播放器」或「MPVKit」后不再被 `.ffmpeg` / `.dash`、倍速 `> 2.0×` 或故障切换偷偷跨核；锁定系统播放器遇不支持的 4K 画质时自动向 1080P / 720P 降级并明确提示。\n  - 自动模式 4K 预选与会话记忆：对 VP9 / DV Profile 7 / 无硬解 AV1 / DTS / TrueHD 等编码直走 MPVKit，并记住同源同画质解码失败记录，避免后续切集反复由 AVPlayer 加载失败再切 MPVKit。\n  - 修复「有声无画」首帧检测盲区：容器头有分辨率但画面未实际出帧时快速触发 `droppedVideoTrack`，并将 401/403/404 等网络错误与解码兼容性错误分流处理。\n- **音乐模块 Coda × iDuanJu 全量重构（Android）**：\n  - 同步全新四 Tab 架构（推荐 · 探索 · 典藏 · 音乐库）、悬浮液态玻璃导航与 API 34 局部 Backdrop 防环崩溃修复、3D 典藏 Cover Flow、14 宫格情绪电台、全屏流光播放页与真实系统音量条同步、迷你播放条上滑展开 / 左滑关闭及详情页视觉升级。\n- **TVBox 导入流程简化与排错提示优化（Android）**：\n  - 一键导入：支持剪贴板订阅 / 配置自动识别直导、统一来源选择弹窗与本地文件多选（一次同时选中配置 JSON 与配套 `.jar` 自动配对）。\n  - 本地 `./xxx.jar` 自动配对：配置缺少本地库时在导入后、配置页、TVBox 主页及报错提示处直接提供「去导入本地文件」入口，自动按配置引用的文件名配对并重新加载。\n  - 报错人话化：`NoClassDefFoundError` / `NoSuchMethodError` 等不兼容报错补充「这份配置的 spider 与当前 App 版本不配套，建议更换配置源」提示。\n- **稳定性修复（Android）**：\n  - 修复长按底部导航栏左右拖动并放手切至「小说」Tab 时因 Dalvik 寄存器越界触发的 `VerifyError` 闪退。\n\n---\n- **iOS**：包内版本 1.0.28 build 29（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.28-android（versionCode 128）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：f1030b0052efcdf529b718223c27e4ec3080a06f\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/49126455886"
+        },
         {
           "version": "1.0.27",
           "buildVersion": "28",
