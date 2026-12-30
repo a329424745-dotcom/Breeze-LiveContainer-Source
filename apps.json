@@ -673,6 +673,14 @@
       "iconURL": "https://raw.githubusercontent.com/zxsos/HGhubX/main/src-tauri/icons/icon.png",
       "versions": [
         {
+          "version": "3.10.4",
+          "buildVersion": "3.10.4",
+          "date": "2026-12-30T12:02:29Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.10.4/HGhubX_3.10.4_ios.ipa",
+          "size": 21911095,
+          "localizedDescription": "HGhubX 3.10.4 iOS 正式版。上游 IPA 未签名，安装前需自行签名。"
+        },
+        {
           "version": "3.10.3",
           "buildVersion": "3.10.3",
           "date": "2026-12-30T04:39:35Z",
