@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 import json
+
+import os
 import re
 import urllib.request
 from datetime import datetime, timezone
@@ -13,6 +15,12 @@ HEADERS = {
     "User-Agent": "Breeze-LiveContainer-Source",
     "X-GitHub-Api-Version": "2022-11-28",
 }
+
+# Authenticated requests get a much higher GitHub API rate limit than
+# anonymous ones (which share a small quota per runner IP and often 403).
+_token = os.environ.get("GITHUB_TOKEN", "").strip()
+if _token:
+    HEADERS["Authorization"] = f"Bearer {_token}"
 REPOSITORIES = {
     "breeze": "https://api.github.com/repos/breeze-project-org/Breeze/releases?per_page=100",
     "iduanju": "https://api.github.com/repos/my-name-is-alan/iDuanJu/releases?per_page=100",
